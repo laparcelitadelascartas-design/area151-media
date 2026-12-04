@@ -1,0 +1,21 @@
+{
+  "etiqueta": "ALERTA POKÉMON TCG",
+  "visual": "sobre",
+  "sello": "ROBADO",
+  "titulo": [
+    "ROBAN 46.000 $",
+    "EN SOBRES POKÉMON"
+  ],
+  "destacado": [
+    "Y LA TIENDA LLAMÓ AL DUEÑO"
+  ],
+  "ficha": "52 sobres Pokémon · de 220 $ a 8.000 $ cada uno",
+  "texto": [
+    "Un empleado de UPS, ya detenido, vendió 3 a una tienda.",
+    "¿Te fías de mandar cartas caras por paquetería?"
+  ],
+  "fuente": "Fuente: CBS News · 1 dic. 2026",
+  "salida": "stories/2026-12-04-ups-sobres-pokemon-robo.jpg",
+  "motivo": "Un empleado de UPS en Stuart (Florida), detenido el 27 nov., se quedó un envío mal etiquetado de 52 sobres Pokémon valorados en unos 46.000 $ (de 220 $ a 8.000 $ cada uno) y vendió 3 a la tienda Double Infinity Gaming, que llamó a un cliente que resultó ser el dueño del envío (CBS News, 1 dic.; FreightWaves, 3 dic., con la declaración jurada y la cifra exacta de 46.065 $; Dexerto, 1 dic.). Puntuó 15/20 (impacto 4, relevancia 3, actualidad 4, conversación 4) frente a la caída del 22,8 % de las ventas de cartas en noviembre según Card Ladder (SI, 2 dic.; 13/20, ya descartada ayer y con matices que no caben en una historia) y los tres sets japoneses de mayo de 2027 (Screen Rant, 23 nov.; demasiado antigua); rota de gradeo a Pokémon, el giro de la tienda que llama al dueño da el '¿en serio?' y la pregunta sobre envíos toca a cualquiera que compre o venda cartas por paquetería en España.",
+  "url_fuente": "https://www.cbsnews.com/news/pokemon-cards-florida-ups-worker-theft/"
+}
