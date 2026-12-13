@@ -179,6 +179,37 @@ def cartas(lista, alto, gap=44):
     return out.resize((out.width // S, out.height // S), Image.LANCZOS)
 
 
+def foto(ruta, alto, recorte=None, sello=None):
+    """Imagen real de la noticia (carta, slab o producto sacado de la fuente), en el hueco de la
+    ilustración. Se recorta si se indica, se redondean las esquinas y lleva el mismo halo lavanda.
+    No se retoca nada más de la imagen.
+
+    ruta: archivo local (p. ej. stories/imagenes/AAAA-MM-DD-tema-medio.jpg)
+    alto: alto final en píxeles de la imagen (sin el halo)
+    recorte: [x0, y0, x1, y1] en píxeles de la imagen original (opcional)
+    """
+    im = Image.open(ruta).convert("RGBA")
+    if recorte:
+        im = im.crop(tuple(recorte))
+    H = alto * S
+    w = int(H * im.width / im.height)
+    im = im.resize((w, H), Image.LANCZOS)
+    r = int(min(w, H) * 0.045)
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, w - 1, H - 1], radius=r, fill=255)
+    im.putalpha(mask)
+    ImageDraw.Draw(im).rounded_rectangle([0, 0, w - 1, H - 1], radius=r, outline=LAV + (200,), width=2 * S)
+    base = _sello(im, sello.upper()) if sello else im
+    pad = 40 * S
+    out = Image.new("RGBA", (base.width + pad * 2, base.height + pad * 2), (0, 0, 0, 0))
+    glow = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    a = base.split()[3].point(lambda v: 120 if v > 0 else 0)
+    glow.paste(Image.new("RGBA", base.size, (150, 110, 255, 255)), (pad, pad), a)
+    out.alpha_composite(glow.filter(ImageFilter.GaussianBlur(18 * S)))
+    out.alpha_composite(base, (pad, pad))
+    return out.resize((out.width // S, out.height // S), Image.LANCZOS)
+
+
 def dibujar(tipo, alto, sello=None):
     H = alto * S
     if tipo == "slab":

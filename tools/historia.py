@@ -12,8 +12,14 @@ spec.json:
   "ficha": "Shiny Rayquaza · Call of Legends (2011)",  # carta/producto exacto, en dorado (opcional)
   "texto": ["Frase corta 1.", "Frase corta 2."],  # 1-3 líneas finas (opcional)
   "fuente": "Fuente: Dexerto · 3 nov. 2026",  # medio y fecha, abajo (obligatoria en noticias)
-  "visual": "slab",                           # ilustración propia: "slab" | "carta" | "sobre" (opcional)
-  "sello": "FALSO",                           # palabra corta estampada sobre la ilustración (opcional)
+  "imagen": {                                 # imagen real de la noticia en el hueco de la ilustración (preferente)
+    "archivo": "stories/imagenes/2026-12-13-xime-pikachu-dexerto.jpg",
+    "recorte": [357, 25, 667, 552],           # x0, y0, x1, y1 sobre la imagen original (opcional)
+    "alto": 300                               # alto en píxeles (opcional; 300 por defecto)
+  },
+  "credito": "Imagen: Dexerto",              # quién firma la imagen, debajo de ella (obligatorio con "imagen")
+  "visual": "slab",                           # ilustración propia si no hay imagen: "slab" | "carta" | "sobre" (opcional)
+  "sello": "FALSO",                           # palabra corta estampada sobre la imagen o la ilustración (opcional)
   "salida": "stories/2026-11-09-cubarsi.jpg"
 }
 
@@ -72,7 +78,12 @@ def main(path):
 
     # Ilustración propia opcional: "visual": "slab" | "carta" | "sobre", "sello": "FALSO"
     visual = None
-    if spec.get("cartas"):
+    if spec.get("imagen"):
+        # imagen real de la noticia (carta, slab o producto) en el hueco de la ilustración
+        from visuales import foto
+        im = spec["imagen"] if isinstance(spec["imagen"], dict) else {"archivo": spec["imagen"]}
+        visual = foto(im["archivo"], im.get("alto", 300), im.get("recorte"), spec.get("sello"))
+    elif spec.get("cartas"):
         # imágenes oficiales de cartas facilitadas por el dueño: [{"imagen", "recorte", "nombre", "codigo"}]
         from visuales import cartas
         visual = cartas(spec["cartas"], spec.get("alto_cartas", 340))
