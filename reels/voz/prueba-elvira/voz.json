@@ -1,0 +1,12 @@
+{
+ "id": "prueba-elvira",
+ "voz": "es-ES-ElviraNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "¡Ojo! Las cartas Pokémon doradas tienen un problema: pe ese a y ce ge ce ya no les ponen nota. Hablamos de las Mega doradas de la era Mega Evolución, como estos dos Charizard.",
+   "duracion": 11.64
+  }
+ ],
+ "total": 11.64
+}
