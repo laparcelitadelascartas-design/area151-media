@@ -176,8 +176,25 @@ def capa_imagen(ruta, alto, recorte=None, forma=None):
     return np.array(out), pad // S
 
 
+def capa_logo(raiz, diam=260):
+    """Logo real de AREA151 (reels/marca/logo-area151.png) con halo lavanda."""
+    ruta = os.path.join(raiz, "reels", "marca", "logo-area151.png")
+    if not os.path.exists(ruta):
+        return capa_ovni(diam)
+    lg = Image.open(ruta).convert("RGBA")
+    lg = lg.crop(lg.getbbox()).resize((diam, diam), Image.LANCZOS)
+    pad = 44
+    out = Image.new("RGBA", (diam + pad * 2, diam + pad * 2), (0, 0, 0, 0))
+    glow = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    a = lg.split()[3].point(lambda v: 130 if v > 0 else 0)
+    glow.paste(Image.new("RGBA", lg.size, (150, 110, 255, 255)), (pad, pad), a)
+    out.alpha_composite(glow.filter(ImageFilter.GaussianBlur(24)))
+    out.alpha_composite(lg, (pad, pad))
+    return np.array(out), pad
+
+
 def capa_ovni(diam=230):
-    """Insignia circular con el OVNI (identidad AREA151)."""
+    """Insignia circular con el OVNI (solo si falta el logo)."""
     S = 3
     D = diam * S
     img = Image.new("RGBA", (D, D), (0, 0, 0, 0))
@@ -364,7 +381,7 @@ def construir(esc, dur, es_portada=False, raiz="."):
                                     datos.get("forma"))
             preparados.append(("imagen", rgba, pad, rgba.shape[0] - 2 * pad))
         elif tipo == "ovni":
-            rgba, pad = capa_ovni()
+            rgba, pad = capa_logo(raiz)
             preparados.append(("ovni", rgba, pad, rgba.shape[0] - 2 * pad))
         elif tipo == "hueco":
             preparados.append(("hueco", None, 0, alto))
