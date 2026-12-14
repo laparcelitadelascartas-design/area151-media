@@ -8,8 +8,18 @@
  },
  "escenas": [
   {
+   "tipo": "presentador",
+   "video": "reels/presentador/2026-12-14-doradas-psa-cgc.mp4",
+   "titulo": [
+    "LAS DORADAS"
+   ],
+   "destacado": [
+    "TIENEN UN PROBLEMA"
+   ]
+  },
+  {
    "tipo": "portada",
-   "voz": "Las cartas Pokémon doradas tienen un problema: pe ese a y ce ge ce ya no les ponen nota.",
+   "voz": "Pe ese a y ce ge ce ya no les ponen nota.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-14-doradas-charizard-wargamer-2.jpg",
     "recorte": [
@@ -22,10 +32,10 @@
    },
    "credito": "Imagen: Wargamer",
    "titulo": [
-    "LAS DORADAS"
+    "PSA Y CGC"
    ],
    "destacado": [
-    "SE QUEDAN SIN NOTA"
+    "YA NO LES PONEN NOTA"
    ]
   },
   {

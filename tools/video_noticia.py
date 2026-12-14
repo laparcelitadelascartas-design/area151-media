@@ -15,6 +15,8 @@ spec:
   "fuente": "Fuente: Bandai (oficial) · 12 dic. 2026",   # pie fijo, obligatorio
   "voz": {"voz": "es-ES-AlvaroNeural", "velocidad": "+8%"},   # opcional
   "escenas": [
+    {"tipo": "presentador", "video": "reels/presentador/<id>.mp4",      # opcional: clip de vidIQ
+     "titulo": ["..."], "destacado": ["..."]},                          # rótulo abajo; habla ella (sin "voz")
     {"tipo": "portada", "voz": "...", "titulo": ["..."], "destacado": ["..."],
      "imagen": {"archivo": "reels/imagenes/x.jpg", "recorte": [x0,y0,x1,y1], "alto": 420},
      "credito": "Imagen: Bandai"},
@@ -30,6 +32,9 @@ spec:
 
 En las escenas "texto" y "cifra" se puede añadir "imagen" pequeña encima (alto 260–340).
 "imagen" admite "forma": "circulo" para un detalle ampliado (lupa).
+La escena "presentador" usa el audio del propio clip (la presentadora dice la frase) y se recorta
+sola al tramo en que habla. Si no hay clip (sin créditos de vidIQ), se quita la escena y la
+portada pasa a ser la primera.
 Reglas de diseño (del dueño): todo lo importante entre y=320 y y=1400; sin subtítulos
 (los pone él en TikTok); cortes limpios dentro de un bloque y transición solo entre
 bloques (portada -> cuerpo -> cierre); el título de la portada sale con una transición
@@ -196,6 +201,68 @@ def capa_ovni(diam=230):
     return np.array(out), pad
 
 
+# ---------------------------------------------------------------- presentador
+class Clip:
+    """Clip de vídeo (la presentadora) a pantalla completa, recortado al tramo en que habla."""
+
+    def __init__(self, ruta, inicio=None, fin=None):
+        self.ruta = ruta
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                    "default=nw=1:nk=1", ruta], capture_output=True, text=True).stdout)
+        audio = leer_audio(ruta)
+        a, b = tramo_hablado(audio, dur)
+        self.inicio = inicio if inicio is not None else a
+        self.fin = fin if fin is not None else b
+        self.audio = audio[int(self.inicio * SR):int(self.fin * SR)]
+        self.dur = self.fin - self.inicio
+        out = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{self.inicio:.3f}", "-i", ruta, "-t", f"{self.dur:.3f}",
+                              "-vf", f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
+                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+        n = len(out) // (W * H * 3)
+        self.frames = np.frombuffer(out[:n * W * H * 3], np.uint8).reshape(n, H, W, 3)
+        print(f"  presentador: {self.inicio:.2f}–{self.fin:.2f} s del clip ({n} fotogramas)")
+
+    def frame(self, t):
+        return self.frames[min(len(self.frames) - 1, max(0, int(t * FPS)))].copy()
+
+
+def tramo_hablado(audio, dur):
+    """Desde justo antes de que empiece a hablar hasta un poco después de terminar."""
+    v = int(0.02 * SR)
+    n = len(audio) // v
+    if n == 0:
+        return 0.0, dur
+    rms = np.sqrt(np.mean(audio[:n * v].reshape(n, v) ** 2, axis=1) + 1e-12)
+    db = 20 * np.log10(rms)
+    db[:20] = -120  # los clips de vídeo IA suelen traer un ruido suelto en los primeros 0,4 s
+    voz = np.where(db > db.max() - 28)[0]
+    if len(voz) == 0:
+        return 0.0, dur
+    a = max(0.0, voz[0] * 0.02 - 0.15)
+    b = min(dur, (voz[-1] + 1) * 0.02 + 0.45)
+    return round(a, 3), round(b, 3)
+
+
+def igualar(x, objetivo_db=-20):
+    """Lleva una pista de voz a un nivel parecido al resto (RMS de las partes con voz)."""
+    v = np.abs(x)
+    m = v > 10 ** (-40 / 20)
+    if m.sum() < SR * 0.2:
+        return x
+    rms = np.sqrt(np.mean(x[m] ** 2))
+    return x * (10 ** (objetivo_db / 20) / rms)
+
+
+def degradado_inferior():
+    """Sombra suave en la parte de abajo para que se lea el rótulo sobre el vídeo."""
+    h = H - 980
+    a = (np.linspace(0, 1, h) ** 1.4 * 215).astype(np.uint8)
+    capa = np.zeros((h, W, 4), np.uint8)
+    capa[..., 0], capa[..., 1], capa[..., 2] = 12, 6, 26
+    capa[..., 3] = a[:, None]
+    return capa
+
+
 # ---------------------------------------------------------------- escenas
 def filas_escena(esc):
     """Devuelve [(tipo, datos, alto_de_fila)] con el contenido de la escena, de arriba abajo."""
@@ -264,6 +331,27 @@ def filas_escena(esc):
             filas.append(("texto", (esc["ficha"], fit(esc["ficha"], "Medium", 40, 28), GOLD, 0), 64))
         textos(esc.get("texto", []), WHITE if tipo == "imagen" else SOFT, 50 if tipo == "imagen" else 44)
     return filas
+
+
+def construir_presentador(esc, dur, etiqueta, fuente):
+    """Rótulo abajo (etiqueta, titular y fuente) sobre el vídeo, sin tapar la cara."""
+    els = [Elemento(degradado_inferior(), 0, 980, 0.0, dy=0, t_out=dur - 0.40, out_dy=0)]
+    filas = []
+    et = etiqueta.upper()
+    filas.append(capa_texto(et, fit(et, "Medium", 32, 24, sp=8), GOLD, sp=8) + (62,))
+    for t in esc.get("titulo", []):
+        f = fit(t.upper(), "Bold", 104)
+        filas.append(capa_texto(t.upper(), f, WHITE) + (int(f.size * 1.18),))
+    for t in esc.get("destacado", []):
+        f = fit(t.upper(), "Bold", 90)
+        filas.append(capa_texto(t.upper(), f, LAV) + (int(f.size * 1.2),))
+    if fuente:
+        filas.append(capa_texto(fuente, fit(fuente, "Regular", 28, 22), GREY) + (44,))
+    y = 1395 - sum(f[2] for f in filas)
+    for k, (rgba, pad, alto) in enumerate(filas):
+        els.append(Elemento(rgba, (W - rgba.shape[1]) // 2, y - pad, 0.25 + k * ESCALON, dy=30, t_out=dur - 0.40))
+        y += alto
+    return els, []
 
 
 def construir(esc, dur, es_portada=False, raiz="."):
@@ -457,7 +545,7 @@ def cargar(path):
 
 def pedir(path):
     spec, raiz = cargar(path)
-    lineas = [e["voz"] for e in spec["escenas"]]
+    lineas = [e["voz"] for e in spec["escenas"] if e.get("voz")]
     pedido = {"lineas": lineas} | spec.get("voz", {})
     destino = os.path.join(raiz, "reels", "voz", "pedidos", spec["id"] + ".json")
     os.makedirs(os.path.dirname(destino), exist_ok=True)
@@ -472,27 +560,37 @@ def plan(spec, raiz, con_voz=True):
     meta = json.load(open(os.path.join(carpeta, "voz.json"), encoding="utf-8")) if con_voz else None
     t = 0.0
     n = len(spec["escenas"])
+    k = 0  # pista de voz que toca
+    clips = {}
     for i, esc in enumerate(spec["escenas"]):
+        if esc.get("tipo") == "presentador":
+            clip = Clip(os.path.join(raiz, esc["video"]), esc.get("inicio"), esc.get("fin"))
+            clips[i] = clip
+            voces.append(igualar(clip.audio))
+            tiempos.append((t, clip.dur, 0.0))
+            t += clip.dur
+            continue
         if con_voz:
-            v = recortar_silencio(leer_audio(os.path.join(carpeta, meta["pistas"][i]["archivo"])))
+            v = igualar(recortar_silencio(leer_audio(os.path.join(carpeta, meta["pistas"][k]["archivo"]))))
         else:
             v = np.zeros(int(len(esc["voz"]) / 15 * SR), np.float32)
+        k += 1
         lead = 0.18 if i == 0 else LEAD
         tail = TAIL_PORTADA if esc.get("tipo") == "portada" else (TAIL_FINAL if i == n - 1 else TAIL)
         dur = lead + len(v) / SR + tail
         voces.append(v)
         tiempos.append((t, dur, lead))
         t += dur
-    return voces, tiempos, t
+    return voces, tiempos, t, clips
 
 
 def bloque(esc):
-    return {"portada": 0, "cierre": 2}.get(esc.get("tipo"), 1)
+    return {"presentador": -1, "portada": 0, "cierre": 2}.get(esc.get("tipo"), 1)
 
 
 def render(path, solo_fotos=False):
     spec, raiz = cargar(path)
-    voces, tiempos, total = plan(spec, raiz, con_voz=not solo_fotos or os.path.exists(
+    voces, tiempos, total, clips = plan(spec, raiz, con_voz=not solo_fotos or os.path.exists(
         os.path.join(raiz, "reels", "voz", spec["id"], "voz.json")))
     print(f"{spec['id']}: {len(spec['escenas'])} escenas, {total:.1f} s")
 
@@ -501,7 +599,10 @@ def render(path, solo_fotos=False):
     escenas = []
     for i, esc in enumerate(spec["escenas"]):
         t0, dur, lead = tiempos[i]
-        els, din = construir(esc, dur, es_portada=esc.get("tipo") == "portada", raiz=raiz)
+        if esc.get("tipo") == "presentador":
+            els, din = construir_presentador(esc, dur, spec["etiqueta"], spec["fuente"])
+        else:
+            els, din = construir(esc, dur, es_portada=esc.get("tipo") == "portada", raiz=raiz)
         fundido = i > 0 and bloque(esc) != bloque(spec["escenas"][i - 1]) and spec["escenas"][i - 1].get("tipo") != "portada"
         escenas.append((t0, dur, els, din, fundido))
 
@@ -509,10 +610,13 @@ def render(path, solo_fotos=False):
         i = max(k for k, e in enumerate(escenas) if e[0] <= t + 1e-6)
         t0, dur, els, din, fundido = escenas[i]
         tl = t - t0
-        fr = base.copy()
-        off = int(t * 9) % H  # estrellas cayendo despacio
-        st = estrellas[H - off:2 * H - off]
-        fr = cv2.add(fr, cv2.merge([st, st, st]) // 3)
+        if i in clips:
+            fr = clips[i].frame(tl)
+        else:
+            fr = base.copy()
+            off = int(t * 9) % H  # estrellas cayendo despacio
+            st = estrellas[H - off:2 * H - off]
+            fr = cv2.add(fr, cv2.merge([st, st, st]) // 3)
         for e in els:
             a, dy, esc = e.estado(tl, dur)
             if a <= 0:
@@ -542,7 +646,7 @@ def render(path, solo_fotos=False):
     print("fotogramas de control en", fotos)
     if spec.get("portada"):
         t0, dur, _, _, _ = escenas[0]
-        Image.fromarray(fotograma(t0 + min(dur - TAIL_PORTADA, 1.2))).save(os.path.join(raiz, spec["portada"]), quality=92)
+        Image.fromarray(fotograma(t0 + min(dur - 0.5, 1.3))).save(os.path.join(raiz, spec["portada"]), quality=92)
     if solo_fotos:
         return
 
@@ -559,7 +663,7 @@ def render(path, solo_fotos=False):
     gan = 0.26 * (1 - 0.55 * env)
     mezcla = mus * gan[:, None] + voz[:, None] * 0.95
     for i in range(1, len(escenas)):
-        if escenas[i][4] or spec["escenas"][i - 1].get("tipo") == "portada":
+        if escenas[i][4] or spec["escenas"][i - 1].get("tipo") in ("portada", "presentador"):
             w = woosh(0.55)
             a = max(0, int((escenas[i][0] - 0.3) * SR))
             mezcla[a:a + len(w)] += w[:n - a] * 0.5
