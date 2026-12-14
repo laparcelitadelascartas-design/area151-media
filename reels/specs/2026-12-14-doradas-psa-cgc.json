@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-14-doradas-psa-cgc",
+ "etiqueta": "GRADEO POKÉMON TCG",
+ "fuente": "Fuentes: PSA (25 nov.) y CGC (3 dic. 2026)",
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+8%"
+ },
+ "escenas": [
+  {
+   "tipo": "portada",
+   "voz": "Las cartas Pokémon doradas tienen un problema: pe ese a y ce ge ce ya no les ponen nota.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-14-doradas-charizard-wargamer-2.jpg",
+    "recorte": [
+     650,
+     0,
+     1815,
+     1080
+    ],
+    "alto": 430
+   },
+   "credito": "Imagen: Wargamer",
+   "titulo": [
+    "LAS DORADAS"
+   ],
+   "destacado": [
+    "SE QUEDAN SIN NOTA"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "voz": "Hablamos de las Mega doradas de la era Mega Evolución, como estos dos Charizard.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-14-doradas-charizard-wargamer-1.jpg",
+    "recorte": [
+     150,
+     60,
+     1760,
+     1065
+    ],
+    "alto": 560
+   },
+   "credito": "Imagen: Wargamer",
+   "texto": [
+    "Mega Hyper Rare · era Mega Evolución"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "Según pe ese a, un fallo de fabricación hace que el oro se estropee con el tiempo y deje manchas.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-14-doradas-charizard-wargamer-2.jpg",
+    "recorte": [
+     1378,
+     222,
+     1798,
+     642
+    ],
+    "alto": 330,
+    "forma": "circulo"
+   },
+   "credito": "Imagen: Wargamer",
+   "titulo": [
+    "EL ORO"
+   ],
+   "destacado": [
+    "SE ESTROPEA"
+   ],
+   "texto": [
+    "Fallo de fabricación, según PSA"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Pe ese a dejó de aceptar las de inglés el 25 de noviembre, y ce ge ce se sumó el 3 de diciembre.",
+   "titulo": "Quién se ha plantado",
+   "items": [
+    [
+     "PSA · 25 nov.",
+     "Deja de aceptar las de inglés"
+    ],
+    [
+     "CGC · 3 dic.",
+     "También las de español: solo AU"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "Y ojo, que ce ge ce incluye también las de español: solo les da el sello de auténtica, sin nota.",
+   "titulo": [
+    "EN ESPAÑOL"
+   ],
+   "destacado": [
+    "TAMPOCO"
+   ],
+   "texto": [
+    "CGC solo las certifica como auténticas (AU)"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "Las japonesas, de momento, se libran: no han dado este problema.",
+   "titulo": [
+    "LAS JAPONESAS"
+   ],
+   "destacado": [
+    "SE LIBRAN"
+   ],
+   "texto": [
+    "De momento, sin el fallo del oro"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Tienes alguna dorada? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "pregunta": [
+    "¿TIENES ALGUNA",
+    "DORADA?"
+   ],
+   "texto": [
+    "Síguenos: vamos a por los 1.500"
+   ]
+  }
+ ],
+ "salida": "reels/2026-12-14-doradas-psa-cgc.mp4",
+ "portada": "reels/2026-12-14-doradas-psa-cgc-portada.jpg"
+}
