@@ -26,7 +26,7 @@ Se usa de dos formas:
 | Drive › AREA151 · Producción › Vídeo › OUT | id `1zKlGWy9lbMST9gMm27Yrc9yEyH9Xe1HT` (vídeos terminados y documentos temporales de imágenes) |
 | Instagram (Windsor.ai) | connector `instagram`, account `17841477091526097` |
 | TikTok (vidIQ) | platform `TIKTOK`, platformAccountId `_0009RwpsoPsgK2CMSHoNsmEwsNILk3wVy9M` |
-| Presentadora (fotograma inicial) | `reels/presentador/presentadora-area151-logo.jpg` (URL pública: jsDelivr con el SHA del commit que la añadió, `6a69dc0b1969324bc4cd5b9055d59c9375f56428`) |
+| Presentadora (fotograma inicial) | `reels/presentador/presentadora-area151-logo-v2.jpg` (URL pública fija abajo, en el paso 6) |
 | Logo | `reels/marca/logo-area151.png` (sale en el plató y en el cierre) |
 | Registro de reels | `reels/registro.md` (y `stories/registro.md` para ver qué se ha contado en historias) |
 
@@ -96,7 +96,7 @@ nunca "#" delante de números de carta.
    768p, 9:16). Si los créditos **no** lo cubren, quita la escena `presentador` (la portada pasa a
    ser la primera, con el gancho en su `voz`) y dilo en la entrega.
 2. Si lo cubren, genera con esos mismos argumentos y `expectedCredits` = precio:
-   - `startFrameUrl`: `https://cdn.jsdelivr.net/gh/laparcelitadelascartas-design/area151-media@6a69dc0b1969324bc4cd5b9055d59c9375f56428/reels/presentador/presentadora-area151-logo.jpg`
+   - `startFrameUrl`: `https://cdn.jsdelivr.net/gh/laparcelitadelascartas-design/area151-media@83a3f24f6a81d9506774784bb2a50737861430b3/reels/presentador/presentadora-area151-logo-v2.jpg`
    - `prompt`: "Photorealistic news intro shot. The AREA151 presenter from the start frame, a young
      woman with a dark ponytail and black bomber jacket, looks straight into the camera and
      delivers a short, energetic breaking-news hook with a lively expression and one natural hand

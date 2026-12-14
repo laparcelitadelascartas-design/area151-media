@@ -346,7 +346,8 @@ def construir_presentador(esc, dur, etiqueta, fuente):
         f = fit(t.upper(), "Bold", 90)
         filas.append(capa_texto(t.upper(), f, LAV) + (int(f.size * 1.2),))
     if fuente:
-        filas.append(capa_texto(fuente, fit(fuente, "Regular", 28, 22), GREY) + (44,))
+        rgba, pad = capa_texto(fuente, fit(fuente, "Regular", 28, 22), GREY)
+        filas.append((rgba, pad - 16, 60))  # 16 px de aire sobre la fuente
     y = 1395 - sum(f[2] for f in filas)
     for k, (rgba, pad, alto) in enumerate(filas):
         els.append(Elemento(rgba, (W - rgba.shape[1]) // 2, y - pad, 0.25 + k * ESCALON, dy=30, t_out=dur - 0.40))
