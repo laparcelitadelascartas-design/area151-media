@@ -1,0 +1,36 @@
+name: Voz para reels
+
+# El agente de vídeos TCG sube un pedido (reels/voz/pedidos/<id>.json) y este
+# flujo genera la voz en off (una pista por frase) y la devuelve al repo.
+on:
+  push:
+    paths:
+      - "reels/voz/pedidos/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voz-reels
+  cancel-in-progress: false
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "edge-tts>=7"
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: python3 tools/voz.py
+      - name: Guardar la voz en el repo
+        run: |
+          git config user.name "AREA151"
+          git config user.email "laparcelitadelascartas@gmail.com"
+          git add reels/voz
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Voz generada para reels"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
