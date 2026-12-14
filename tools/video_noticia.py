@@ -301,7 +301,7 @@ def construir(esc, dur, es_portada=False, raiz="."):
         print(f"  AVISO: la escena '{esc.get('tipo')}' no cabe ({total}px de {ZONA[1] - ZONA[0]})")
     els, dinamicos = [], []
     n = 0
-    t_out = dur - TAIL_PORTADA + 0.1 if es_portada else None
+    t_out = dur - 0.40 if es_portada else None  # la salida termina justo en el corte
     for p in preparados:
         kind, rgba, pad, alto = p[:4]
         if kind == "hueco":
@@ -425,6 +425,21 @@ def paso_alto(x, corte=80):
     return np.fft.irfft(np.fft.rfft(x) * h, n).astype(np.float32)
 
 
+def comprimir(x):
+    """Compresión suave y limitador con anticipación SOLO en la voz; la mezcla final solo lleva
+    ganancia lineal (el limitador tanh en la mezcla distorsionaba la voz)."""
+    from scipy.io import wavfile
+    tmp = tempfile.mkdtemp()
+    a, b = os.path.join(tmp, "v.wav"), os.path.join(tmp, "vc.wav")
+    wavfile.write(a, SR, x.astype(np.float32))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-af",
+                    ("acompressor=threshold=-24dB:ratio=3:attack=2:release=120:makeup=2,"
+                     "alimiter=limit=0.35:attack=4:release=50:level=disabled"),
+                    "-c:a", "pcm_f32le", b], check=True)
+    y = wavfile.read(b)[1].astype(np.float32)
+    return np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)]
+
+
 def medir(ruta):
     out = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", ruta, "-af", "ebur128=peak=true",
                           "-f", "null", "-"], capture_output=True, text=True).stderr
@@ -537,7 +552,7 @@ def render(path, solo_fotos=False):
     for v, (t0, dur, lead) in zip(voces, tiempos):
         a = int((t0 + lead) * SR)
         voz[a:a + len(v)] += v
-    voz = paso_alto(voz) * 1.0
+    voz = comprimir(paso_alto(voz))
     mus = musica(total + 1, semilla=sum(map(ord, spec["id"])))[:n]
     env = cv2.GaussianBlur(np.abs(voz).reshape(-1, 1), (1, 0), sigmaX=0, sigmaY=SR * 0.08).ravel()
     env = np.clip(env / (env.max() + 1e-6) * 3, 0, 1)
