@@ -28,8 +28,8 @@ jobs:
       - run: python3 tools/voz.py
       - name: Guardar la voz en el repo
         run: |
-          git config user.name "AREA151"
-          git config user.email "laparcelitadelascartas@gmail.com"
+          git config user.name "AREA151 bot"
+          git config user.email "area151-bot@users.noreply.github.com"
           git add reels/voz
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
           git commit -m "Voz generada para reels"
