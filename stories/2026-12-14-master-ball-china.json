@@ -1,0 +1,25 @@
+{
+  "etiqueta": "NOVEDAD POKÉMON TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-14-master-ball-china-kantopost.jpg",
+    "recorte": [115, 148, 1810, 932],
+    "alto": 325
+  },
+  "credito": "Imagen: Kanto Post",
+  "titulo": [
+    "2.571 SOBRES",
+    "POR UNA MASTER BALL"
+  ],
+  "destacado": [
+    "20 VECES MÁS RARA QUE UNA SIR"
+  ],
+  "ficha": "Master Ball Holo · Winning Partners (Pokémon China, 2027)",
+  "texto": [
+    "Media para una concreta; sale en China el 15 de enero.",
+    "¿Cuál es la carta que más te ha costado sacar?"
+  ],
+  "fuente": "Fuente: Kanto Post · 12 dic. 2026",
+  "salida": "stories/2026-12-14-master-ball-china.jpg",
+  "motivo": "Kanto Post (12 dic.), con las probabilidades oficiales de Pokémon China, calcula que en la miniexpansión china Winning Partners (cajas de 68 y 390 yuanes, a la venta el 15 ene. 2027) hay un 0,7 % por sobre de sacar una Master Ball Holo (18 Pokémon), unos 2.571 sobres de media para una concreta, unas 20,6 veces más difícil que una SIR concreta. Puntuó 14/20 (impacto 4, relevancia 2, actualidad 4, conversación 4) frente al sobre La Leyenda del Mar Plateado de Pokémon TCG Pocket (13/20, sale el 16 dic. pero anunciado el 2 dic.), el tráiler de la película Pokémon: Wildcard (12/20), el regreso del Magikarp de la Mega Festa coreana (12/20) y el robo con persecución en Anaheim (12/20). No se encontró nada igual de fuerte de fútbol ni de One Piece en los últimos 7 días, así que se repite Pokémon, pero con novedad de producto en vez de subasta. Se cambia la pregunta de sí/no por una de experiencia propia para buscar respuestas.",
+  "url_fuente": "https://www.kantopost.com/pokemon-tcg/winning-partners-china-reveal/"
+}
