@@ -1,0 +1,45 @@
+{
+  "etiqueta": "NOVEDAD ONE PIECE TCG",
+  "cartas": [
+    {
+      "imagen": "stories/imagenes/2026-12-15-op-vivi-karoo-onepiecedb.jpg",
+      "recorte": [
+        3,
+        3,
+        543,
+        757
+      ],
+      "nombre": "Vivi & Karoo",
+      "codigo": "ST37-013"
+    },
+    {
+      "imagen": "stories/imagenes/2026-12-15-op-ms-all-sunday-onepiecedb.jpg",
+      "recorte": [
+        3,
+        4,
+        447,
+        636
+      ],
+      "nombre": "Ms. All Sunday",
+      "codigo": "ST38-003"
+    }
+  ],
+  "alto_cartas": 360,
+  "credito": "Versión japonesa · Imágenes: Bandai, vía OnePieceDB · © Eiichiro Oda/Shueisha, Toei Animation",
+  "titulo": [
+    "VUELVE ALABASTA"
+  ],
+  "destacado": [
+    "DOS MAZOS ESTE VIERNES"
+  ],
+  "ficha": "Starter Decks ST-37 y ST-38 · en inglés el 18 dic.",
+  "texto": [
+    "¿Con cuál te quedas: Vivi o Nico Robin?"
+  ],
+  "fuente": "Fuente: Bandai (web oficial) · 11 dic. 2026",
+  "salida": "stories/2026-12-15-op-mazos-alabasta.jpg",
+  "motivo": "Sustituye a la historia de la feria de Barcelona, que el dueño borró por tratar un tema redundante; pidió otra que no tuviera nada que ver. One Piece no salía desde el 19 nov. y no repite ferias, estafas, robos ni subastas. Los Starter Decks ST-37 (The Desert Princess and the Pirates, líder Monkey.D.Luffy) y ST-38 (Baroque Works, líder Crocodile) salen en inglés el viernes 18 dic. a 16,99 $ de precio recomendado; Bandai publicó las listas de cartas el 11 dic. Se enseña una Super Rare de cada mazo con una pregunta amable para elegir, el formato que el dueño aprobó con Loki y Saint Shamrock. Se descartó la Superfractor 1/1 de Lamine Yamal (347.700 $) por ser otra subasta y no poder llevar imagen real de la carta.",
+  "url_fuente": "https://en.onepiece-cardgame.com/products/st37.html",
+  "url_fuente_2": "https://en.onepiece-cardgame.com/products/st38.html",
+  "url_imagen": "https://onepiecedb.io/article/st-37-st-38-reveal-vivi-karoo-nami-ms-all-sunday-mr-3"
+}
