@@ -1,0 +1,33 @@
+{
+  "etiqueta": "POLÉMICA TCG EN ESPAÑA",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-15-feria-barcelona-tcgverso.jpg",
+    "recorte": [
+      0,
+      99,
+      1255,
+      420
+    ],
+    "alto": 230
+  },
+  "credito": "Imagen: comunicado de Mega Card Show, vía TCGverso",
+  "titulo": [
+    "SUSPENDEN UNA FERIA",
+    "DE CARTAS EN BARCELONA"
+  ],
+  "destacado": [
+    "MINUTOS ANTES DE ABRIR"
+  ],
+  "ficha": "Mega Card Show · World Trade Center · 12 dic. 2026",
+  "texto": [
+    "Varios vendedores hablan de sobreventa de mesas;",
+    "la organización culpa al recinto.",
+    "¿Cuál ha sido tu peor feria de cartas?"
+  ],
+  "fuente": "Fuente: El Caso y Crónica Global · 14 y 15 dic. 2026",
+  "salida": "stories/2026-12-15-feria-barcelona-suspendida.jpg",
+  "motivo": "La feria Mega Card Show Barcelona (World Trade Center, sábado 12 dic.) se suspendió minutos antes de abrir, con los vendedores ya dentro. Los afectados hablan de más de 326 mesas vendidas y 187 montadas (Crónica Global, 15 dic.); la organización dice que el recinto le quitó un 33 % del espacio 15 horas antes y promete devolver entradas y mesas en 21 días naturales. Puntuó 18/20 (impacto 4, relevancia 5, actualidad 4, conversación 5) frente a la Superfractor 1/1 de Lamine Yamal (Topps Chrome Euro 2024, PSA 10) vendida por 347.700 $ en Goldin el 12 dic. (17/20, buena opción para mañana), los mazos ST-37 y ST-38 de One Piece que salen el 18 dic. (12/20) y la subida del 15 % de los sobres japoneses desde mayo de 2027 (11/20, anunciada en noviembre). Es un tema de España que afecta a compradores y vendedores de cualquier TCG y rompe la racha de subastas y novedades de Pokémon. Se dan las dos versiones porque los hechos están en disputa y Crónica Global no recoge ninguna denuncia presentada todavía.",
+  "url_fuente": "https://cronicaglobal.elespanol.com/vida/20261215/feria-cartas-pokemon-barcelona-fiasco-camino-juzgados/1003742820528_0.html",
+  "url_fuente_2": "https://elcaso.elnacional.cat/es/noticias/suspenden-ultima-hora-feria-cartas-pokemon-tcg-barcelona-overbooking-estafa-maxima_1739940102.html",
+  "url_imagen": "https://www.tcgverso.com/noticias/38/mega-card-show-barcelona-cancelado/"
+}
