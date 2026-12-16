@@ -30,9 +30,8 @@
    "voz": "Dentro hay treinta y seis sobres de la primera edición: trescientas noventa y seis cartas sin estrenar.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-16-caja-base-set-heritage-si.jpg",
-    "recorte": [985, 880, 1235, 1130],
-    "alto": 270,
-    "forma": "circulo"
+    "recorte": [490, 655, 1262, 1130],
+    "alto": 300
    },
    "credito": "Imagen: Heritage Auctions, vía Sports Illustrated",
    "cifra": "396 cartas",
@@ -54,7 +53,7 @@
    "voz": "El veintinueve de noviembre, otra caja igual pasó del millón.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-16-caja-base-set-goldin-cardlines.jpg",
-    "alto": 540
+    "alto": 490
    },
    "credito": "Imagen: Goldin, vía Cardlines",
    "titulo": ["1.171.200 $"],
