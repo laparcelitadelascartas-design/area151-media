@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-16-caja-base-set-record",
+ "voz": "es-ES-AlvaroNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "Es de mil novecientos noventa y nueve, sigue precintada y se ha vendido por un millón trescientos setenta y cinco mil dólares.",
+   "duracion": 6.912
+  },
+  {
+   "archivo": "linea-02.mp3",
+   "texto": "Dentro hay treinta y seis sobres de la primera edición: trescientas noventa y seis cartas sin estrenar.",
+   "duracion": 5.592
+  },
+  {
+   "archivo": "linea-03.mp3",
+   "texto": "En dos mil veintiuno, el récord era de cuatrocientos ocho mil. Este septiembre, setecientos cincuenta mil.",
+   "duracion": 7.392
+  },
+  {
+   "archivo": "linea-04.mp3",
+   "texto": "El veintinueve de noviembre, otra caja igual pasó del millón.",
+   "duracion": 4.032
+  },
+  {
+   "archivo": "linea-05.mp3",
+   "texto": "Y ese récord solo ha durado doce días.",
+   "duracion": 3.096
+  },
+  {
+   "archivo": "linea-06.mp3",
+   "texto": "¿Tú la abrirías o la dejarías cerrada? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "duracion": 8.184
+  }
+ ],
+ "total": 35.208
+}
