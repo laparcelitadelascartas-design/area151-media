@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-16-caja-base-set-record",
+ "etiqueta": "RÉCORD POKÉMON TCG",
+ "fuente": "Fuentes: Sports Illustrated (15 dic. 2026), Heritage y Cardlines",
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+8%"
+ },
+ "escenas": [
+  {
+   "tipo": "presentador",
+   "video": "reels/presentador/2026-12-16-caja-base-set-record.mp4",
+   "titulo": ["UNA CAJA POKÉMON"],
+   "destacado": ["MÁS DE 1.000.000 $"]
+  },
+  {
+   "tipo": "portada",
+   "voz": "Es de mil novecientos noventa y nueve, sigue precintada y se ha vendido por un millón trescientos setenta y cinco mil dólares.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-16-caja-base-set-heritage-si.jpg",
+    "alto": 430
+   },
+   "credito": "Imagen: Heritage Auctions, vía Sports Illustrated",
+   "titulo": ["1.375.000 $"],
+   "destacado": ["LA CAJA RÉCORD"],
+   "ficha": "Heritage Auctions · 11 dic. 2026"
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Dentro hay treinta y seis sobres de la primera edición: trescientas noventa y seis cartas sin estrenar.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-16-caja-base-set-heritage-si.jpg",
+    "recorte": [985, 880, 1235, 1130],
+    "alto": 270,
+    "forma": "circulo"
+   },
+   "credito": "Imagen: Heritage Auctions, vía Sports Illustrated",
+   "cifra": "396 cartas",
+   "contador": true,
+   "destacado": ["SIN ESTRENAR"],
+   "texto": ["36 sobres de 11 · Set Base, 1.ª edición"]
+  },
+  {
+   "tipo": "lista",
+   "voz": "En dos mil veintiuno, el récord era de cuatrocientos ocho mil. Este septiembre, setecientos cincuenta mil.",
+   "titulo": "El récord de la caja",
+   "items": [
+    ["408.000 $", "Enero de 2021 · Heritage"],
+    ["750.000 $", "Septiembre de 2026 · Heritage"]
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "voz": "El veintinueve de noviembre, otra caja igual pasó del millón.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-16-caja-base-set-goldin-cardlines.jpg",
+    "alto": 540
+   },
+   "credito": "Imagen: Goldin, vía Cardlines",
+   "titulo": ["1.171.200 $"],
+   "texto": ["29 nov. 2026 · Goldin"]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Y ese récord solo ha durado doce días.",
+   "cifra": "12 días",
+   "contador": true,
+   "destacado": ["DURÓ ESE RÉCORD"],
+   "texto": ["Del 29 de noviembre al 11 de diciembre"]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Tú la abrirías o la dejarías cerrada? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "pregunta": ["¿LA ABRIRÍAS", "O NI LOCO?"],
+   "texto": ["Síguenos: vamos a por los 1.500"]
+  }
+ ],
+ "salida": "reels/2026-12-16-caja-base-set-record.mp4",
+ "portada": "reels/2026-12-16-caja-base-set-record-portada.jpg"
+}
