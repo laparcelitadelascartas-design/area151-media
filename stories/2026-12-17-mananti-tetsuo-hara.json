@@ -1,0 +1,31 @@
+{
+  "etiqueta": "NOVEDAD POKÉMON TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-17-mananti-hara-vgc.jpg",
+    "recorte": [
+      37,
+      37,
+      781,
+      1077
+    ],
+    "alto": 366
+  },
+  "credito": "Versión en inglés · Imagen: VGC · © Pokémon/Nintendo/Creatures/GAME FREAK",
+  "titulo": [
+    "DE KENSHIRO"
+  ],
+  "destacado": [
+    "A POKÉMON"
+  ],
+  "ficha": "Fervor de Mananti el Destructor · Puños Fluidos (feb. 2027)",
+  "texto": [
+    "La dibuja Tetsuo Hara (El Puño de la Estrella del Norte).",
+    "¿Qué otro mangaka quieres ver en una carta?"
+  ],
+  "fuente": "Fuente: Nintendúo · 17 dic. 2026",
+  "salida": "stories/2026-12-17-mananti-tetsuo-hara.jpg",
+  "motivo": "Nintendúo y VGC publican hoy, 17 dic. a las 11:00, la carta de rareza Rara Ilustración Especial Fervor de Mananti el Destructor (Crasher Wake's Fervor, 113/080), ilustrada por Tetsuo Hara, dibujante de El Puño de la Estrella del Norte; es su segunda carta Pokémon tras el Palafin ex de Evoluciones Prismáticas. Puntuó 17/20 (impacto 3, relevancia 5, actualidad 5, conversación 4) frente a la plataforma de cartas Pokémon digitales de Coinbase (13/20), la Pikachu Illustrator PSA 8 vendida por 1.687.500 $ en Heritage (12/20, otra subasta) y la niña a la que sus cartas Pokémon pudieron salvar de un puma (12/20, del 9 dic.). Tras One Piece y fútbol tocaba Pokémon, hay imagen real de la carta y no es otra subasta, robo ni estafa.",
+  "url_fuente": "https://nintenduo.com/carta-fervor-mananti-destructor-tetsuo-hara-megaevolucion-punos-fluidos-exclusiva/",
+  "url_fuente_2": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
+  "url_imagen": "https://www.videogameschronicle.com/files/2026/12/ME07_EN_113-819x1114-d2f9276.png"
+}
