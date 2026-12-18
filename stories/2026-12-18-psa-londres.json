@@ -1,0 +1,31 @@
+{
+  "etiqueta": "NOVEDAD GRADEO · PSA",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-18-psa-londres-psa.jpg",
+    "recorte": [
+      395,
+      680,
+      712,
+      1212
+    ],
+    "alto": 270
+  },
+  "credito": "Imagen: PSA",
+  "titulo": [
+    "PSA ABRE",
+    "EN LONDRES"
+  ],
+  "destacado": [
+    "EL 19 DE ENERO"
+  ],
+  "ficha": "Centro de recepción PSA UK · Hammersmith (Londres)",
+  "texto": [
+    "Sin aduanas para el Reino Unido: cartas, sobres y entradas.",
+    "¿Para cuándo uno en España?"
+  ],
+  "fuente": "Fuente: PSA (oficial) · 14 dic. 2026",
+  "salida": "stories/2026-12-18-psa-londres.jpg",
+  "motivo": "PSA anunció el 14 dic. que el 19 ene. 2027 abre en Hammersmith (Londres) su centro de recepción para el Reino Unido (envío y precios locales, sin aduanas; cartas, sobres y entradas), tras abrir este año en Alemania. Puntuó 12/20 (impacto 2, relevancia 3, actualidad 3, conversación 4) frente a la One Piece Flame-Flame Fruit 1/1 PSA 10 de Goldin (descartada: el precio de 269.620 $ solo aparece en el blog PreGradeCards, sin confirmar en Goldin ni en un medio fiable, y la imagen de Goldin no se pudo descargar), la persecución por la autopista tras el robo de cartas Pokémon en Anaheim (9/20, otro robo, del 12 dic. y Pokémon dos días seguidos) y el Regional de Riftbound de Madrid agotado en 90 s (del 9 dic., fuera de plazo). Tras Pokémon ayer tocaba rotar, el gradeo rinde por encima de la media en el registro y la fuente es oficial.",
+  "url_fuente": "https://www.psacard.com/articles/articleview/15799/psa-new-uk-receiving-center",
+  "url_imagen": "https://images.ctfassets.net/l40e281thfxr/7ihpOozj9RYr93bTLZsDkS/d2f2cdd9519b141f0fcc0956dbb06799/UK_announcement.png"
+}
