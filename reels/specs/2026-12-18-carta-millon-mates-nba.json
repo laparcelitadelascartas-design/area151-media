@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-18-carta-millon-mates-nba",
+ "etiqueta": "NOTICIA TOPPS · NBA",
+ "fuente": "Fuentes: Sports Illustrated (12 dic.), RotoWire (14 dic.) y Dexerto (15 dic. 2026)",
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+8%"
+ },
+ "escenas": [
+  {
+   "tipo": "portada",
+   "voz": "¡Ojo! El ganador del concurso de mates de la ene be a se llevará una carta valorada en un millón de dólares.",
+   "titulo": [
+    "1.000.000 $"
+   ],
+   "destacado": [
+    "EN UNA CARTA"
+   ],
+   "ficha": "Premio del concurso de mates · NBA 2027"
+  },
+  {
+   "tipo": "texto",
+   "voz": "Es una carta Topps única, de la que solo existirá un ejemplar, y la entrega Fanatics Studios.",
+   "titulo": [
+    "CARTA TOPPS"
+   ],
+   "destacado": [
+    "ÚNICA: 1/1"
+   ],
+   "texto": [
+    "La entrega Fanatics Studios,",
+    "nuevo productor de eventos de la NBA"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Hasta ahora, el premio era de ciento cinco mil dólares: se multiplica casi por diez.",
+   "cifra": "105.000 $",
+   "contador": true,
+   "destacado": [
+    "EL PREMIO HASTA AHORA"
+   ],
+   "texto": [
+    "Ahora: una carta valorada en 1.000.000 $"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Se decide el sábado veinte de febrero, en Fínix.",
+   "titulo": "Cuándo y dónde",
+   "items": [
+    [
+     "20 de febrero de 2027",
+     "Sábado · fin de semana del All-Star"
+    ],
+    [
+     "Phoenix (Arizona)",
+     "Concurso de mates de la NBA"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "Y el ganador elige: venderla en el momento o quedársela.",
+   "titulo": [
+    "¿VENDERLA"
+   ],
+   "destacado": [
+    "O GUARDARLA?"
+   ],
+   "texto": [
+    "El ganador elige: venderla ya o quedársela"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "El diseño aún es secreto, y se esperan más cartas únicas para el concurso de triples.",
+   "titulo": [
+    "EL DISEÑO"
+   ],
+   "destacado": [
+    "AÚN ES SECRETO"
+   ],
+   "texto": [
+    "También se esperan cartas 1/1 para",
+    "el concurso de triples y el Shooting Stars"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "Si te la llevas tú, ¿la vendes o te la quedas? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "pregunta": [
+    "¿LA VENDES",
+    "O TE LA QUEDAS?"
+   ],
+   "texto": [
+    "Síguenos: vamos a por los 1.500"
+   ]
+  }
+ ],
+ "salida": "reels/2026-12-18-carta-millon-mates-nba.mp4",
+ "portada": "reels/2026-12-18-carta-millon-mates-nba-portada.jpg"
+}
