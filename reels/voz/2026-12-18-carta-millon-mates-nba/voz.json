@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-18-carta-millon-mates-nba",
+ "voz": "es-ES-AlvaroNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "¡Ojo! El ganador del concurso de mates de la ene be a se llevará una carta valorada en un millón de dólares.",
+   "duracion": 6.936
+  },
+  {
+   "archivo": "linea-02.mp3",
+   "texto": "Es una carta Topps única, de la que solo existirá un ejemplar, y la entrega Fanatics Studios.",
+   "duracion": 5.712
+  },
+  {
+   "archivo": "linea-03.mp3",
+   "texto": "Hasta ahora, el premio era de ciento cinco mil dólares: se multiplica casi por diez.",
+   "duracion": 5.376
+  },
+  {
+   "archivo": "linea-04.mp3",
+   "texto": "Se decide el sábado veinte de febrero, en Fínix.",
+   "duracion": 3.648
+  },
+  {
+   "archivo": "linea-05.mp3",
+   "texto": "Y el ganador elige: venderla en el momento o quedársela.",
+   "duracion": 3.888
+  },
+  {
+   "archivo": "linea-06.mp3",
+   "texto": "El diseño aún es secreto, y se esperan más cartas únicas para el concurso de triples.",
+   "duracion": 5.208
+  },
+  {
+   "archivo": "linea-07.mp3",
+   "texto": "Si te la llevas tú, ¿la vendes o te la quedas? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "duracion": 8.712
+  }
+ ],
+ "total": 39.48
+}
