@@ -35,8 +35,8 @@
    "voz": "Y tiene la nota máxima, pe ese a diez: solo hay doce con esa nota.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-21-gengar-psa10-alt-1.jpg",
-    "recorte": [100, 75, 1095, 370],
-    "alto": 190
+    "recorte": [100, 190, 1095, 345],
+    "alto": 150
    },
    "credito": "Imagen: Alt, vía StupidDope",
    "cifra": "12",
