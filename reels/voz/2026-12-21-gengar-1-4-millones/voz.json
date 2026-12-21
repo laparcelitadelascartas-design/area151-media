@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-21-gengar-1-4-millones",
+ "voz": "es-ES-AlvaroNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "¡Ojo! Esta carta de Gengar se acaba de vender por un millón cuatrocientos mil dólares.",
+   "duracion": 6.0
+  },
+  {
+   "archivo": "linea-02.mp3",
+   "texto": "Es el Gengar de Legendary Collection, de dos mil dos, en la versión que brilla por toda la carta menos en el dibujo.",
+   "duracion": 6.84
+  },
+  {
+   "archivo": "linea-03.mp3",
+   "texto": "Y tiene la nota máxima, pe ese a diez: solo hay doce con esa nota.",
+   "duracion": 4.752
+  },
+  {
+   "archivo": "linea-04.mp3",
+   "texto": "En junio, una igual se vendió por cuatrocientos ocho mil dólares, y ya era la Gengar más cara de la historia.",
+   "duracion": 6.216
+  },
+  {
+   "archivo": "linea-05.mp3",
+   "texto": "Seis meses después, se ha pagado más del triple.",
+   "duracion": 3.456
+  },
+  {
+   "archivo": "linea-06.mp3",
+   "texto": "Y bate dos récords: es la Gengar más cara jamás vendida y la carta más cara de Legendary Collection.",
+   "duracion": 5.904
+  },
+  {
+   "archivo": "linea-07.mp3",
+   "texto": "¿Tú pagarías tanto por un Gengar? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "duracion": 8.016
+  }
+ ],
+ "total": 41.184
+}
