@@ -12,12 +12,21 @@
    "voz": "¡Ojo! Esta carta de Gengar se acaba de vender por un millón cuatrocientos mil dólares.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-21-gengar-psa10-alt-1.jpg",
-    "recorte": [90, 60, 1105, 1235],
+    "recorte": [
+     90,
+     60,
+     1105,
+     1235
+    ],
     "alto": 430
    },
    "credito": "Imagen: Alt, vía StupidDope",
-   "titulo": ["1,4 MILLONES $"],
-   "destacado": ["POR UN GENGAR"],
+   "titulo": [
+    "1,4 MILLONES $"
+   ],
+   "destacado": [
+    "POR UN GENGAR"
+   ],
    "ficha": "Vendida en Alt · PSA 10"
   },
   {
@@ -28,51 +37,86 @@
     "alto": 560
    },
    "credito": "Imagen: Alt, vía StupidDope",
-   "texto": ["Legendary Collection · 2002", "Reverse holo · 11/110"]
+   "texto": [
+    "Legendary Collection · 2002",
+    "Reverse holo · 11/110"
+   ]
   },
   {
    "tipo": "cifra",
    "voz": "Y tiene la nota máxima, pe ese a diez: solo hay doce con esa nota.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-21-gengar-psa10-alt-1.jpg",
-    "recorte": [100, 190, 1095, 345],
+    "recorte": [
+     100,
+     190,
+     1095,
+     345
+    ],
     "alto": 150
    },
    "credito": "Imagen: Alt, vía StupidDope",
    "cifra": "12",
    "contador": true,
-   "destacado": ["EN PSA 10"],
-   "texto": ["Solo 12 copias tienen esa nota"]
+   "destacado": [
+    "EN PSA 10"
+   ],
+   "texto": [
+    "Solo 12 copias tienen esa nota"
+   ]
   },
   {
    "tipo": "cifra",
-   "voz": "En junio, otra igual se vendió por cuatrocientos ocho mil dólares, y ya era la Gengar más cara de la historia.",
+   "voz": "En junio, una igual se vendió por cuatrocientos ocho mil dólares, y ya era la Gengar más cara de la historia.",
    "cifra": "408.000 $",
    "contador": true,
-   "destacado": ["EN JUNIO"],
-   "texto": ["Otra igual en PSA 10 · Fanatics Collect", "Ya era la Gengar más cara (SI)"]
+   "destacado": [
+    "EN JUNIO"
+   ],
+   "texto": [
+    "Una igual en PSA 10 · Fanatics Collect",
+    "Ya era la Gengar más cara (SI)"
+   ]
   },
   {
    "tipo": "texto",
    "voz": "Seis meses después, se ha pagado más del triple.",
-   "titulo": ["MÁS DEL"],
-   "destacado": ["TRIPLE"],
-   "texto": ["De 408.000 $ a 1,4 millones $", "en seis meses"]
+   "titulo": [
+    "MÁS DEL"
+   ],
+   "destacado": [
+    "TRIPLE"
+   ],
+   "texto": [
+    "De 408.000 $ a 1,4 millones $",
+    "en seis meses"
+   ]
   },
   {
    "tipo": "lista",
    "voz": "Y bate dos récords: es la Gengar más cara jamás vendida y la carta más cara de Legendary Collection.",
    "titulo": "Dos récords",
    "items": [
-    ["La Gengar más cara", "Nunca se había pagado tanto por una"],
-    ["Récord de Legendary Collection", "La carta más cara de la colección"]
+    [
+     "La Gengar más cara",
+     "Nunca se había pagado tanto por una"
+    ],
+    [
+     "Récord de Legendary Collection",
+     "La carta más cara de la colección"
+    ]
    ]
   },
   {
    "tipo": "cierre",
    "voz": "¿Tú pagarías tanto por un Gengar? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
-   "pregunta": ["¿PAGARÍAS TANTO", "POR UN GENGAR?"],
-   "texto": ["Síguenos: vamos a por los 1.500"]
+   "pregunta": [
+    "¿PAGARÍAS TANTO",
+    "POR UN GENGAR?"
+   ],
+   "texto": [
+    "Síguenos: vamos a por los 1.500"
+   ]
   }
  ],
  "salida": "reels/2026-12-21-gengar-1-4-millones.mp4",
