@@ -1,0 +1,33 @@
+{
+  "etiqueta": "POLÉMICA POKÉMON TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-22-rgb-mew-dexerto.jpg",
+    "recorte": [
+      128,
+      100,
+      1472,
+      800
+    ],
+    "alto": 280
+  },
+  "credito": "Imagen: Dexerto",
+  "titulo": [
+    "LOS 3 MEW RGB",
+    "EN UN SOLO SOBRE"
+  ],
+  "destacado": [
+    "11.000 $ Y SIN VÍDEO"
+  ],
+  "ficha": "Mew R/RGB, G/RGB y B/RGB · 30th Celebration (2026)",
+  "texto": [
+    "Una tienda de EE. UU. asegura que los sacó un niño.",
+    "¿Te lo crees?"
+  ],
+  "fuente": "Fuente: Dexerto · 20 dic. 2026",
+  "salida": "stories/2026-12-22-rgb-mew-un-sobre.jpg",
+  "motivo": "Dexerto (20 dic.) cuenta que la tienda Kitchen Table Games asegura que un niño sacó en su local de Carolina del Norte los tres Mew RGB (rojo, verde y azul), las tres cartas más valiosas de 30th Celebration, de un mismo sobre, con un precio de mercado conjunto de algo más de 11.000 $ el 19 dic. (TCGPursuit, datos de TCGplayer); no hay vídeo y el dueño se mantiene en que es verdad. Puntuó 18/20 (impacto 4, relevancia 4, actualidad 5, conversación 5) frente a la caída del Gold Star Mudkip PSA 10 de 1.046.250 $ a 375.000 $ (18/20, pero la venta de Heritage solo la dan stupidDOPE y PokeBin y podría haber una reventa posterior más alta, así que se descartó por no poder verificarla), el Pikachu Illustrator PSA 8 vendido por 1,69 M$ en Heritage (13/20, otra subasta y de la misma que ya salió el 19 dic.), el Prerelease Raichu por 450.000 $ (12/20) y las novedades de producto de PokéGuardian del 17 dic. (10/20). En One Piece (última noticia oficial, la fe de erratas de OP-18 del 18 dic.) y en fútbol no había nada fuerte y reciente, por eso repite Pokémon; cambia el ángulo: no es subasta, es una apertura polémica que invita a opinar.",
+  "url_fuente": "https://www.dexerto.com/pokemon/card-shop-claims-kid-pulled-11000-in-rgb-mew-pokemon-cards-from-one-pack-3438353/",
+  "url_fuente_2": "https://globalmatrix.substack.com/p/north-carolina-shop-says-kid-pulled",
+  "url_imagen": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/15/pokemon-30th-tcg-mew-rgb.jpg",
+  "nota_imagen": "La foto de la noticia del 20 dic. es la del niño con las cartas (no se usa por ser una persona); se usa la imagen de las tres cartas que publicó Dexerto el 15 sept. en su artículo sobre la revelación de los Mew RGB."
+}
