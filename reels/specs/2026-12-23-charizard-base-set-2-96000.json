@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-23-charizard-base-set-2-96000",
+ "etiqueta": "RÉCORD POKÉMON TCG",
+ "fuente": "Fuentes: Cardsrealm y StupidDope (22 dic. 2026), datos de Alt",
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "+8%"
+ },
+ "escenas": [
+  {
+   "tipo": "portada",
+   "voz": "¡Ojo! Este Charizard, que es una reimpresión, se acaba de vender por noventa y seis mil dólares.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-23-charizard-base-set-2-stupiddope-1.jpg",
+    "recorte": [40, 40, 1160, 1230],
+    "alto": 430
+   },
+   "credito": "Imagen: Fanatics Collect, vía StupidDope",
+   "titulo": ["96.000 $"],
+   "destacado": ["POR UN CHARIZARD"],
+   "ficha": "Base Set 2 · PSA 10 · Fanatics Collect"
+  },
+  {
+   "tipo": "imagen",
+   "voz": "Es el de Base Set dos, del año dos mil, que reimprimió cartas de Base Set y de Jungla.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-23-charizard-base-set-2-polygon-2.jpg",
+    "recorte": [590, 140, 1060, 788],
+    "alto": 560
+   },
+   "credito": "Imagen: Wizards of the Coast, vía Polygon",
+   "texto": ["Base Set 2 · 24 feb. 2000", "130 cartas ya vistas en Base Set o Jungla"]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Con la nota máxima, pe ese a diez, se vendió tras veintisiete pujas en la subasta semanal de Fanatics Collect.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-23-charizard-base-set-2-stupiddope-1.jpg",
+    "recorte": [105, 55, 1090, 352],
+    "alto": 150
+   },
+   "credito": "Imagen: Fanatics Collect, vía StupidDope",
+   "cifra": "27",
+   "contador": true,
+   "destacado": ["PUJAS"],
+   "texto": ["Subasta semanal de Fanatics Collect", "Cerrada el 21 dic. 2026"]
+  },
+  {
+   "tipo": "lista",
+   "voz": "En agosto, uno con la misma nota se pagó a cuarenta y tres mil doscientos dólares. Hace tres meses, a cincuenta y siete mil seiscientos.",
+   "titulo": "Lo que se ha pagado en PSA 10",
+   "items": [
+    ["43.200 $", "24 de agosto de 2026"],
+    ["57.600 $", "Hace tres meses · récord anterior"],
+    ["96.000 $", "21 de diciembre · nuevo récord"]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "voz": "Ahora, un sesenta y siete por ciento más que el récord anterior, en solo noventa y un días.",
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-23-charizard-base-set-2-cardsrealm-3.jpg",
+    "recorte": [330, 0, 1050, 720],
+    "alto": 300,
+    "forma": "circulo"
+   },
+   "credito": "Imagen: Fanatics Collect, vía Cardsrealm",
+   "titulo": ["+67 %"],
+   "destacado": ["EN 91 DÍAS"],
+   "texto": ["De 57.600 $ a 96.000 $"]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Y es que con un diez hay muy pocos: setenta, frente a mil cuatrocientos siete con un nueve.",
+   "cifra": "70",
+   "contador": true,
+   "destacado": ["EN PSA 10"],
+   "texto": ["Frente a 1.407 en PSA 9", "Un PSA 9 se vendió por 1.725 $ el 10 nov."]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Tú pagarías tanto por una reimpresión? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "pregunta": ["¿PAGARÍAS TANTO", "POR UNA REIMPRESIÓN?"],
+   "texto": ["Síguenos: vamos a por los 1.500"]
+  }
+ ],
+ "salida": "reels/2026-12-23-charizard-base-set-2-96000.mp4",
+ "portada": "reels/2026-12-23-charizard-base-set-2-96000-portada.jpg"
+}
