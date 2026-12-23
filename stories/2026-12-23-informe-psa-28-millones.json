@@ -1,0 +1,34 @@
+{
+  "etiqueta": "INFORME ANUAL PSA 2026",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-23-informe-psa-psa.jpg",
+    "recorte": [
+      128,
+      60,
+      737,
+      548
+    ],
+    "alto": 300
+  },
+  "credito": "Imagen: PSA",
+  "titulo": [
+    "PSA GRADEÓ MÁS DE",
+    "28 MILLONES DE CARTAS"
+  ],
+  "destacado": [
+    "MÁS DE LA MITAD, POKÉMON"
+  ],
+  "texto": [
+    "Más del 38 % de todas las Pokémon que PSA",
+    "ha gradeado en su historia, solo este año.",
+    "¿Has mandado alguna a gradear en 2026?"
+  ],
+  "fuente": "Fuente: PSA, Bleacher Nation y Heavy · 21-22 dic. 2026",
+  "salida": "stories/2026-12-23-informe-psa-28-millones.jpg",
+  "motivo": "PSA publicó su informe anual de gradeo de 2026: más de 28 millones de cartas gradeadas (web oficial de PSA), más de la mitad de Pokémon y casi el doble de cartas TCG que de deportes (Bleacher Nation, 22 dic.), y, según un mensaje de PSA que cita Heavy (21 dic.), más del 38 % de todas las Pokémon que PSA ha gradeado en su historia se gradearon en 2026; además, el fútbol subió un 35,7 %. Puntuó 17/20 (impacto 4, relevancia 4, actualidad 5, conversación 4) frente a la fiebre Pokémon en Japón de EFE/Infobae (14/20: sin imagen y otra vez Pokémon tras la historia de ayer), el Team Set de Topps del Barça agotado en EE. UU. (13/20: artículo patrocinado, producto del 14 dic. y cartas con fotos de jugadores) y la Pikachu Illustrator PSA 8 por 1,69 M$ (descartada: misma subasta de Heritage que ya salió el 19 dic.). Cambia de temática respecto a ayer (aperturas Pokémon) a gradeo y lleva la imagen oficial del informe con slabs de One Piece y Pokémon.",
+  "url_fuente": "https://www.bleachernation.com/collectibles/2026/12/22/psa-has-released-a-fascinating-annual-grading-report-for-2026/",
+  "url_fuente_2": "https://www.psacard.com/info/grading-report",
+  "url_fuente_3": "https://heavy.com/sports/cards/psa-grading-report/",
+  "url_imagen": "https://images.ctfassets.net/l40e281thfxr/B4UYVwl9yqBiVeXyl1da6/f3d1f83f599607fb42bd3dd650f5e23a/2026_PSA_Annual_Grading_Report_-_SEO.jpg",
+  "nota_imagen": "Imagen promocional oficial del informe (og:image de psacard.com/info/grading-report) con tres slabs: Monkey D. Luffy (One Piece) PSA 10, Charizard (Pokémon 30th Celebration Classic Collection) PSA 10 y una carta de Cooper Flagg; se recorta para dejar solo los slabs de Luffy y Charizard y no mostrar la foto de una persona real."
+}
