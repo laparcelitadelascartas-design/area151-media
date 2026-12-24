@@ -1,0 +1,23 @@
+{
+  "etiqueta": "FIEBRE POKÉMON EN JAPÓN",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-24-japon-pokemon-efe.jpg",
+    "recorte": [40, 90, 1160, 590],
+    "alto": 300
+  },
+  "credito": "Imagen: EFE",
+  "titulo": ["EXÁMENES DE POKÉMON", "PARA PODER COMPRAR"],
+  "destacado": ["ASÍ FRENAN LA REVENTA"],
+  "texto": [
+    "Tiendas de Japón con sorteos con identificación,",
+    "límites por cliente y cajas desprecintadas.",
+    "¿Lo quieres también en España?"
+  ],
+  "fuente": "Fuente: EFE · 23 dic. 2026",
+  "salida": "stories/2026-12-24-japon-examenes-pokemon.jpg",
+  "motivo": "EFE (Tokio, 23 dic.) cuenta que la fiebre por las cartas Pokémon en Japón ha llevado a tiendas a vender algunos productos con exámenes de conocimiento (Bic Camera pidió en abril un test de Pokémon para comprar cajas de Ninja Spinner), sorteos con verificación por SMS e identificación, límites por cliente y cajas desprecintadas, e incluso a vetar la venta a extranjeros (Girafull Hiroshima, 23 nov., retirado tres días después), además de robos con bandas 'yami baito'. Puntuó 18/20 (impacto 4, relevancia 4, actualidad 5, conversación 5) frente a las latas apilables de Mega Charizard X, Mega Charizard Y y Mega Gardevoir del 6 mar. 2027 (ICv2, 22 dic.; 16/20), el regalo de PSA de un Mewtwo dorado a la niña de 11 años que pasó junto a un puma (16/20, pero no se pudo leer Dexerto ni otra fuente fiable y la protagonista es una menor), la Mega Lucario Z Premium Collection (13/20) y el set chino del 4.º aniversario de One Piece (12/20, solo China). En fútbol no salió nada fuerte de los últimos días. Cambia de temática respecto a ayer (gradeo) y conecta con el debate de la reventa en España; lleva la foto de EFE de cartas a la venta en Japón con sus precios.",
+  "url_fuente": "https://www.infobae.com/america/agencias/2026/12/23/la-fiebre-por-las-cartas-pokemon-desata-robos-y-restricciones-ineditas-en-japon/",
+  "url_fuente_2": "https://www.cooperativa.cl/noticias/magazine/tendencias/fiebre-por-las-cartas-pokemon-desata-robos-y-restricciones-ineditas-en/2026-12-23/125410.html",
+  "url_imagen": "https://www.cooperativa.cl/noticias/site/artic/20261223/imag/foto_0000000120261223125410.jpg",
+  "nota_imagen": "Foto de EFE que acompaña la noticia en Cooperativa (og:image, 'Foto: EFE'): cartas Pokémon japonesas en fundas en un expositor con etiquetas de precio en yenes (Pikachu de El Grito 288/SM-P a 498.000 yenes, Pikachu 001/S-P a 54.800 yenes y Bellibolt ex de Nanjamo SAR a 5.780 yenes). Sin personas. Recortada para quitar los bordes."
+}
