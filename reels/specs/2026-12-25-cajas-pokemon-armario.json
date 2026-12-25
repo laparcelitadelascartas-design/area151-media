@@ -10,20 +10,33 @@
   {
    "tipo": "presentador",
    "video": "reels/presentador/2026-12-25-cajas-pokemon-armario.mp4",
-   "titulo": ["15 CAJAS POKÉMON"],
-   "destacado": ["EN UN ARMARIO"]
+   "titulo": [
+    "15 CAJAS POKÉMON"
+   ],
+   "destacado": [
+    "EN UN ARMARIO"
+   ]
   },
   {
    "tipo": "portada",
    "voz": "Son de hace unos veinticinco años, y dos ya se han vendido por unos cincuenta y seis mil dólares cada una.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-25-cajas-pokemon-armario-cardsrealm-1.jpg",
-    "recorte": [20, 15, 1010, 500],
+    "recorte": [
+     20,
+     15,
+     1010,
+     500
+    ],
     "alto": 420
    },
    "credito": "Imagen: Noriyuki Kamezawa / Sankei Shimbun, vía Cardsrealm",
-   "titulo": ["56.000 $"],
-   "destacado": ["POR CAJA"],
+   "titulo": [
+    "56.000 $"
+   ],
+   "destacado": [
+    "POR CAJA"
+   ],
    "ficha": "Subasta de Goldin · noviembre de 2026"
   },
   {
@@ -31,55 +44,111 @@
    "voz": "Las encontró una empresa de limpieza en Japón, al vaciar la casa de una persona mayor fallecida.",
    "imagen": {
     "archivo": "reels/imagenes/2026-12-25-cajas-pokemon-armario-newsis-3.jpg",
-    "recorte": [0, 230, 1800, 985],
+    "recorte": [
+     0,
+     230,
+     1800,
+     985
+    ],
     "alto": 480
    },
    "credito": "Imagen: Noriyuki Kamezawa (X), vía Newsis",
-   "texto": ["Kansai Clean Service · Nara (Japón)", "Encontradas en enero de 2026"]
+   "texto": [
+    "Kansai Clean Service · Nara (Japón)",
+    "Encontradas en enero de 2026"
+   ]
   },
   {
    "tipo": "cifra",
    "voz": "Eran quince cajas, y nueve seguían con su plástico original.",
    "imagen": {
-    "archivo": "reels/imagenes/2026-12-25-cajas-pokemon-armario-mirrormedia-2.jpg",
-    "recorte": [1010, 375, 1600, 888],
+    "archivo": "reels/imagenes/2026-12-25-cajas-pokemon-armario-cardsrealm-1.jpg",
+    "recorte": [
+     630,
+     335,
+     945,
+     535
+    ],
     "alto": 300
    },
-   "credito": "Imagen: Kansai Clean Service (YouTube), vía Mirror Media",
+   "credito": "Imagen: Noriyuki Kamezawa / Sankei Shimbun, vía Cardsrealm",
    "cifra": "15",
    "contador": true,
-   "destacado": ["CAJAS"],
-   "texto": ["9 con su plástico original", "Productos de hacia 1999-2000"]
+   "destacado": [
+    "CAJAS"
+   ],
+   "texto": [
+    "9 con su plástico original",
+    "Productos de hacia 1999-2000"
+   ]
   },
   {
    "tipo": "texto",
    "voz": "La empresa podía quedárselo todo, pero avisó a la familia y le pagó unos cuarenta y cinco millones de yenes.",
-   "titulo": ["45 MILLONES"],
-   "destacado": ["DE YENES"],
-   "texto": ["Lo que pagó la empresa a la familia"]
+   "titulo": [
+    "45 MILLONES"
+   ],
+   "destacado": [
+    "DE YENES"
+   ],
+   "texto": [
+    "Lo que pagó la empresa a la familia"
+   ]
   },
   {
    "tipo": "lista",
    "voz": "En noviembre, Goldin subastó las dos primeras, con sesenta sobres cada una.",
    "titulo": "La subasta en Goldin",
    "items": [
-    ["2 cajas vendidas", "Noviembre de 2026"],
-    ["Unos 56.000 $ cada una", "Cerca de 9 millones de yenes"],
-    ["60 sobres por caja", "Unas 600 cartas"]
+    [
+     "2 cajas vendidas",
+     "Noviembre de 2026"
+    ],
+    [
+     "Unos 56.000 $ cada una",
+     "Cerca de 9 millones de yenes"
+    ],
+    [
+     "60 sobres por caja",
+     "Unas 600 cartas"
+    ]
    ]
   },
   {
    "tipo": "texto",
    "voz": "Y quedan siete cajas precintadas, que saldrán a subasta a partir de principios de dos mil veintisiete.",
-   "titulo": ["QUEDAN 7"],
-   "destacado": ["CAJAS PRECINTADAS"],
-   "texto": ["Y otros objetos de la colección", "A subasta desde principios de 2027"]
+   "titulo": [
+    "QUEDAN 7"
+   ],
+   "destacado": [
+    "CAJAS PRECINTADAS"
+   ],
+   "texto": [
+    "Y otros objetos de la colección",
+    "A subasta desde principios de 2027"
+   ],
+   "imagen": {
+    "archivo": "reels/imagenes/2026-12-25-cajas-pokemon-armario-newsis-3.jpg",
+    "recorte": [
+     380,
+     430,
+     1010,
+     985
+    ],
+    "alto": 300
+   },
+   "credito": "Imagen: Noriyuki Kamezawa (X), vía Newsis"
   },
   {
    "tipo": "cierre",
    "voz": "¿Tú las abrirías o las venderías? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
-   "pregunta": ["¿LAS ABRIRÍAS", "O LAS VENDERÍAS?"],
-   "texto": ["Síguenos: vamos a por los 1.500"]
+   "pregunta": [
+    "¿LAS ABRIRÍAS",
+    "O LAS VENDERÍAS?"
+   ],
+   "texto": [
+    "Síguenos: vamos a por los 1.500"
+   ]
   }
  ],
  "salida": "reels/2026-12-25-cajas-pokemon-armario.mp4",
