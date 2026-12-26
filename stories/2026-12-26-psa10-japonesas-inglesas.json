@@ -1,0 +1,33 @@
+{
+  "etiqueta": "DATO GRADEO PSA",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-26-charizard-151-psa10-gamestop.jpg",
+    "recorte": [
+      40,
+      30,
+      1153,
+      1010
+    ],
+    "alto": 255
+  },
+  "credito": "Imagen: GameStop",
+  "titulo": [
+    "83,4 % DE PSA 10",
+    "EN JAPONESAS"
+  ],
+  "destacado": [
+    "EN INGLESAS, 44,5 %"
+  ],
+  "ficha": "Charizard ex 199/165 · 151 (2023) · PSA 10 · 1.091 $",
+  "texto": [
+    "En japonés, ese Charizard en PSA 10 vale 466 $.",
+    "¿Tú gradeas japonesas o inglesas?"
+  ],
+  "fuente": "Fuente: CardWire (datos de PSA de 11 colecciones) · 24 dic. 2026",
+  "salida": "stories/2026-12-26-psa10-japonesas-inglesas.jpg",
+  "motivo": "CardWire (24 dic.) sumó las poblaciones de PSA (vía GemRate) de 11 parejas de colecciones equivalentes de Pokémon en japonés e inglés, desde 151 (2023) hasta Delta Reign (2026): el 83,4 % de las japonesas gradeadas sacó PSA 10 frente al 44,5 % de las inglesas, y el Charizard ex de 151 en PSA 10 vale 466 $ en japonés (201) frente a 1.091 $ en inglés (199). Puntuó 18/20 (impacto 4, relevancia 5, actualidad 4, conversación 5) frente al aviso de la BBC sobre cartas falsas en Navidad (24 dic., 15/20), el informe de reventa de CardTrack con productos Pokémon hasta un 140 % sobre el PVP en el Reino Unido (24 dic., nota de prensa, 14/20) y el Charizard Skyridge PSA 9 por 30.000 $ como venta top de un mercado tranquilo antes de Navidad (StupidDope, 25 dic., 12/20). En fútbol y One Piece no salió nada fuerte de los últimos días. Cambia de temática respecto a ayer (de mercado/ventas récord a gradeo) y toca un debate que divide a los coleccionistas en España.",
+  "url_fuente": "https://cardwire.com/wire/2026-12-24-japanese-pokemon-cards-grade-psa-10-at-83-4-in-11-set-pairs-against-44-5-for-english",
+  "url_imagen": "https://media.gamestop.com/i/gamestop/prod-1_front_PSA_96789430_20260822170758694",
+  "pagina_imagen": "https://www.gamestop.com/graded-trading-cards/graded-cards/tcg-cards/pokemon-cards/products/2023-pokemon-mew-en-151-199-charizard-ex-special-illustration-rare-psa-10/PSA96789430",
+  "nota_imagen": "Foto del slab PSA 10 (cert. 96789430) del Charizard ex 199/165 de 151 en inglés que publica GameStop en su ficha de producto. Las imágenes de CardWire (foto de los slabs inglés y japonés, vía eBay) y de pokemon.com no se pudieron descargar. Sin personas. Recortada a la etiqueta y la parte superior de la carta."
+}
