@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-28-luffy-millon-ebay",
+ "voz": "es-ES-AlvaroNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "Es la puja con la que cerró en eBay este Luffy chino del cuarto aniversario, en pe ese a diez.",
+   "duracion": 5.4
+  },
+  {
+   "archivo": "linea-02.mp3",
+   "texto": "Es la versión limitada: va numerada y lleva el sello del cuarto aniversario.",
+   "duracion": 4.608
+  },
+  {
+   "archivo": "linea-03.mp3",
+   "texto": "Pero ojo: Sports Illustrated no ha confirmado que se haya pagado, y supera con mucho otras ventas de esta carta.",
+   "duracion": 6.84
+  },
+  {
+   "archivo": "linea-04.mp3",
+   "texto": "Eso sí, la fiebre es real: este año, pe ese a ha gradeado un seiscientos veintisiete por ciento más de cartas de One Piece.",
+   "duracion": 7.584
+  },
+  {
+   "archivo": "linea-05.mp3",
+   "texto": "Y en el mismo top de la semana, un Mudkip con estrella dorada, en pe ese a diez, por seiscientos mil dólares.",
+   "duracion": 6.552
+  },
+  {
+   "archivo": "linea-06.mp3",
+   "texto": "¿Tú te crees lo del Luffy? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "duracion": 7.536
+  }
+ ],
+ "total": 38.52
+}
