@@ -1,0 +1,34 @@
+{
+  "etiqueta": "DATO GRADEO ONE PIECE TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-29-luffy-kanto-post.jpg",
+    "recorte": [
+      160,
+      0,
+      1760,
+      1080
+    ],
+    "alto": 245
+  },
+  "credito": "Imagen: Kanto Post",
+  "titulo": [
+    "PSA GRADEÓ 902.150",
+    "CARTAS DE LUFFY"
+  ],
+  "destacado": [
+    "+916 % EN UN AÑO"
+  ],
+  "ficha": "Pikachu 1.678.440 · Charizard 1.131.495 · Luffy 902.150",
+  "texto": [
+    "Es el 3.º personaje TCG más gradeado por PSA.",
+    "¿Adelantará a Charizard en 2027?"
+  ],
+  "fuente": "Fuente: Kanto Post y Sports Illustrated (datos de PSA) · 24-28 dic. 2026",
+  "salida": "stories/2026-12-29-luffy-psa-902150.jpg",
+  "motivo": "Kanto Post (28 dic.) cuenta, con el informe anual de PSA (16 nov. 2025–15 nov. 2026), que PSA gradeó 902.150 cartas de Monkey D. Luffy, un 916 % más que el año anterior (dato confirmado por Sports Illustrated, 24 dic.), y que es el 3.º personaje TCG más gradeado tras Pikachu (1.678.440) y Charizard (1.131.495), a 229.345 cartas de este (cifras también en Polkastarter, 22 dic.). Puntuó 17/20 (impacto 4, relevancia 4, actualidad 4, conversación 5) frente a Pikachu, que vendió más de 4 veces más cartas que Charizard en 90 días según CardWire (27 dic., 18/20, descartada para no encadenar otro día de Pokémon tras cuatro de los últimos cinco), los dos turistas japoneses acusados en Taiwán de robar más de 300 cartas Pokémon con dorsales falsos en una carrera temática (Focus Taiwan, 29 dic., 14/20, otra vez robos tras la historia de ayer) y el Mudkip Gold Star PSA 10 por 600.000 $ de las ventas semanales de Sports Illustrated (28 dic., 13/20, venta del 20 dic.). En fútbol no salió nada sólido de los últimos días. Vuelve One Piece (la última fue el 20 dic.), con el formato de datos de gradeo que más alcance ha tenido estas semanas, y enfrenta a Luffy con Charizard, lo que invita a opinar a las dos comunidades; es un dato distinto de la historia del 23 dic. (total de 28 millones), aunque salga del mismo informe.",
+  "url_fuente": "https://www.kantopost.com/one-piece-tcg/luffy-psa-submissions-2026/",
+  "url_fuente_2": "https://www.si.com/collectibles/psa-releases-comprehensive-2026-grading-data",
+  "url_fuente_3": "https://polkastarter.com/blog/psa-2026-annual-grading-report-most-graded-cards",
+  "url_imagen": "https://www.kantopost.com/content/images/2026/12/one-piece-TCG-Luffy-charizard-1.jpeg",
+  "nota_imagen": "Imagen principal del artículo de Kanto Post (og:image): ilustración de Luffy de una carta Top Prize de One Piece TCG en primer plano. Se recorta un poco por los lados; no muestra personas reales. No se reutiliza la imagen oficial del informe de PSA (slabs de Luffy y Charizard) porque ya salió en la historia del 23 dic. Sin sello: el «TOP 3» tapaba la cara de Luffy."
+}
