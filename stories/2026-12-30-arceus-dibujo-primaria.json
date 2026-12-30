@@ -1,0 +1,33 @@
+{
+  "etiqueta": "RÉCORD POKÉMON TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2026-12-30-arceus-kanto-post.jpg",
+    "recorte": [
+      80,
+      105,
+      520,
+      790
+    ],
+    "alto": 270
+  },
+  "credito": "Imagen: Kanto Post (anuncio de Alt)",
+  "titulo": [
+    "880.612 $ POR",
+    "UN ARCEUS"
+  ],
+  "destacado": [
+    "DIBUJADO EN PRIMARIA"
+  ],
+  "ficha": "Arceus · Promo Design Contest (Japón, 2009) · PSA 10",
+  "texto": [
+    "Dobla con creces el anterior récord de Arceus.",
+    "¿Pagarías eso por un dibujo de primaria?"
+  ],
+  "fuente": "Fuente: Kanto Post · 29 dic. 2026",
+  "salida": "stories/2026-12-30-arceus-dibujo-primaria.jpg",
+  "motivo": "Kanto Post (29 dic.) cuenta que un Arceus promo del concurso de diseño de cartas de 2009 en Japón (organizado por Shogakukan), con el dibujo de Mikako Nishizaki, premiado en la categoría de 6.º curso de primaria, se vendió en PSA 10 por 880.612 $ en una subasta de Alt el 24 dic. (56 pujas, una de 4 copias en PSA 10, según el anuncio de Alt), más del doble del anterior récord de subasta de un Arceus (390.000 $, a principios de diciembre). Puntuó 18/20 (impacto 5, relevancia 4, actualidad 5, conversación 4) frente al robo de unos 300.000 $ en cartas Pokémon en una tienda de Vancouver el día de Navidad (Global News, 14/20: otra vez robos tras la historia del 28 dic. y no se pudo leer la fuente), el Champions League Aichi 3rd Place promo PSA 10 por 419.600 $ en eBay (Sports Illustrated, 28 dic., 14/20) y la colección especial en inglés del 3 de abril que cerraría la serie Megaevolución (PokéBeach, 29 dic., 15/20: descartada por ser una exclusiva sin confirmar por The Pokémon Company). En fútbol no salió ninguna noticia de cartas de los últimos días. Cambia de One Piece (ayer) a Pokémon con el formato de ventas récord que mejor funciona, lleva la foto real del slab y una pregunta fácil de contestar, como pedía el log de ayer.",
+  "url_fuente": "https://www.kantopost.com/pokemon-tcg/arceus-2009-promo/",
+  "url_fuente_2": "https://www.blocktempo.com/pokemon-arceus-2009-design-contest-card-child-artwork-alt-auction/",
+  "url_imagen": "https://www.kantopost.com/content/images/2026/12/arceus-sale-pokemon-auction-sale.jpg",
+  "nota_imagen": "Captura del anuncio de la venta en Alt que publica Kanto Post en el artículo: slab PSA 10 «2009 P.M. JPN. DESIGN CNTST. ARCEUS PROMO - 6th GRADE WINNER», con el precio de 880.612 $, 56 pujas y población de 4 en PSA 10. Se recorta solo el slab; no aparecen personas."
+}
