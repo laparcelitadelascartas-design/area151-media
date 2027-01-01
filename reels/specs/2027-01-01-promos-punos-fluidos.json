@@ -9,7 +9,7 @@
   "escenas": [
     {
       "tipo": "portada",
-      "voz": "¡Ojo! Estas son las cuatro cartas promo del prelanzamiento de la nueva expansión de Pokémon.",
+      "voz": "¡Ojo! Estas son las cuatro promos del prelanzamiento de la nueva expansión de Pokémon.",
       "imagen": {
         "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-fila.png",
         "alto": 310
@@ -25,10 +25,10 @@
     },
     {
       "tipo": "imagen",
-      "voz": "Blastoise y Machamp, holográficas y con una ilustración alternativa.",
+      "voz": "Blastoise y Machamp, holográficas y con ilustración alternativa.",
       "imagen": {
         "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-pareja-1.png",
-        "alto": 600
+        "alto": 560
       },
       "credito": "Imagen: The Pokémon Company, vía PokéBeach",
       "texto": [
@@ -38,10 +38,10 @@
     },
     {
       "tipo": "imagen",
-      "voz": "Y las otras dos son Falinks y Persian, con el sello de la expansión.",
+      "voz": "Y las otras dos: Falinks y Persian.",
       "imagen": {
         "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-pareja-2.png",
-        "alto": 600
+        "alto": 560
       },
       "credito": "Imagen: The Pokémon Company, vía PokéBeach",
       "texto": [
@@ -51,7 +51,7 @@
     },
     {
       "tipo": "lista",
-      "voz": "Cada jugador se lleva la caja del prelanzamiento: un mazo de cuarenta cartas con una de las promos y cuatro sobres. Y además, tres sobres por participar.",
+      "voz": "Cada jugador se lleva un mazo de cuarenta cartas con una de ellas, cuatro sobres, y tres más por participar.",
       "titulo": "LA CAJA DEL PRELANZAMIENTO",
       "items": [
         [
@@ -70,7 +70,7 @@
     },
     {
       "tipo": "cifra",
-      "voz": "Los torneos de prelanzamiento empiezan el veintitrés de enero en tiendas participantes, y según PokéBeach duran hasta el treinta y uno.",
+      "voz": "Los torneos empiezan el veintitrés de enero en las tiendas participantes.",
       "cifra": "23 ENE.",
       "destacado": [
         "EMPIEZAN LOS TORNEOS"
@@ -82,10 +82,10 @@
     },
     {
       "tipo": "texto",
-      "voz": "Y el seis de febrero sale la expansión, con las primeras Megaevoluciones Z del juego y Mega-Lucario Z al frente.",
+      "voz": "Y el seis de febrero sale la expansión, con las primeras Megaevoluciones Z y Mega-Lucario Z al frente.",
       "imagen": {
         "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokeguardian-sobre.png",
-        "alto": 340
+        "alto": 380
       },
       "credito": "Imagen: The Pokémon Company, vía PokeGuardian",
       "titulo": [
@@ -101,7 +101,7 @@
     },
     {
       "tipo": "cierre",
-      "voz": "¿Cuál de las cuatro quieres que te toque? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+      "voz": "¿Cuál quieres que te toque? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
       "pregunta": [
         "¿CUÁL QUIERES",
         "QUE TE TOQUE?"
