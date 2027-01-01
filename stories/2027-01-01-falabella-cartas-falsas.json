@@ -1,0 +1,33 @@
+{
+  "etiqueta": "ALERTA POKÉMON TCG",
+  "imagen": {
+    "archivo": "stories/imagenes/2027-01-01-falabella-cartas-falsas-theclinic.jpg",
+    "recorte": [
+      600,
+      0,
+      1200,
+      648
+    ],
+    "alto": 280
+  },
+  "credito": "Imagen: The Clinic",
+  "titulo": [
+    "DENUNCIA CARTAS",
+    "POKÉMON FALSAS"
+  ],
+  "destacado": [
+    "COMPRADAS EN FALABELLA"
+  ],
+  "ficha": "Set de cartas Pokémon · Falabella (Chile) · 60.000 pesos",
+  "texto": [
+    "Falabella investiga y le ha devuelto el dinero.",
+    "¿Te han colado alguna vez cartas falsas?"
+  ],
+  "fuente": "Fuente: The Clinic · 31 dic. 2026",
+  "salida": "stories/2027-01-01-falabella-cartas-falsas.jpg",
+  "motivo": "Una clienta denuncia (vídeo en TikTok, recogido el 31 dic. por The Clinic y BioBioChile) que el set de cartas Pokémon que compró el 5 dic. por 60.000 pesos en una tienda Falabella de Santiago de Chile, en liquidación, para regalárselo a su hijo de 9 años por Navidad, era falso («los sobres, la impresión, es china»); Falabella confirma a The Clinic que investiga el caso y que le devolvió todo el dinero como medida preventiva. Puntuó 17/20 (impacto 4, relevancia 3, actualidad 5, conversación 5) frente a la tienda japonesa que pide el carné a quien parezca demasiado mayor para comprar cartas Pokémon (Kanto Post, 31 dic., 15/20: tienda sin nombre, relato de primera mano y restricciones en Japón ya publicadas el 24 dic.), el robo de unos 300.000 $ en cartas Pokémon en Vancouver el día de Navidad (CTV, 29 dic., 13/20: robos ya el 28 dic.), el Mudkip Gold Star PSA 10 por 600.000 $ en Fanatics (Sports Illustrated, 28 dic., 13/20: venta del 20 dic. y muchas ventas récord seguidas) y la redada en Suecia con cartas robadas valoradas en siete cifras (Aftonbladet, 25 dic., 12/20). Cambia de temática tras el fútbol de ayer (falsificaciones no salían desde el 8 dic.), llega justo después de Navidad, cuando muchos han regalado cartas, la cuenta un medio en español y la pregunta es fácil de contestar; lleva la foto real de la comparación de cartas (recortada a las dos cartas).",
+  "url_fuente": "https://theclinic.cl/2026/12/31/la-impresion-es-china-clienta-denuncia-que-compro-cartas-pokemon-en-falabella-para-su-hijo-en-navidad-y-resultaron-siendo-falsas",
+  "url_fuente_2": "https://biobiochile.cl/noticias/sociedad/viral/2026/12/31/mujer-denuncia-venta-de-cartas-pokemon-falsas-en-falabella-empresa-inicio-investigacion.shtml",
+  "url_imagen": "https://static.theclinic.cl/media/2026/12/31-145448_tm39_Unknown-331-1200x648.jpg",
+  "nota_imagen": "Imagen de The Clinic: la original es un montaje con una foto de productos Pokémon a la izquierda y, a la derecha, la comparación de una carta original con la comprada en Falabella (pie de foto de The Clinic). Se recorta solo a la comparación de las dos cartas; abajo a la derecha se ve la yema de un dedo."
+}
