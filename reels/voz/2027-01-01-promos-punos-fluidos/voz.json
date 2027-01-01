@@ -1,0 +1,42 @@
+{
+ "id": "2027-01-01-promos-punos-fluidos",
+ "voz": "es-ES-AlvaroNeural",
+ "pistas": [
+  {
+   "archivo": "linea-01.mp3",
+   "texto": "¡Ojo! Estas son las cuatro cartas promo del prelanzamiento de la nueva expansión de Pokémon.",
+   "duracion": 6.168
+  },
+  {
+   "archivo": "linea-02.mp3",
+   "texto": "Blastoise y Machamp, holográficas y con una ilustración alternativa.",
+   "duracion": 4.488
+  },
+  {
+   "archivo": "linea-03.mp3",
+   "texto": "Y las otras dos son Falinks y Persian, con el sello de la expansión.",
+   "duracion": 4.248
+  },
+  {
+   "archivo": "linea-04.mp3",
+   "texto": "Cada jugador se lleva la caja del prelanzamiento: un mazo de cuarenta cartas con una de las promos y cuatro sobres. Y además, tres sobres por participar.",
+   "duracion": 9.648
+  },
+  {
+   "archivo": "linea-05.mp3",
+   "texto": "Los torneos de prelanzamiento empiezan el veintitrés de enero en tiendas participantes, y según PokéBeach duran hasta el treinta y uno.",
+   "duracion": 7.464
+  },
+  {
+   "archivo": "linea-06.mp3",
+   "texto": "Y el seis de febrero sale la expansión, con las primeras Megaevoluciones Z del juego y Mega-Lucario Z al frente.",
+   "duracion": 7.032
+  },
+  {
+   "archivo": "linea-07.mp3",
+   "texto": "¿Cuál de las cuatro quieres que te toque? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+   "duracion": 8.112
+  }
+ ],
+ "total": 47.16
+}
