@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-01-promos-punos-fluidos",
+  "etiqueta": "NOTICIA POKÉMON TCG",
+  "fuente": "Fuentes: The Pokémon Company y Play! Pokémon (oficial), PokéBeach (28 dic. 2026)",
+  "voz": {
+    "voz": "es-ES-AlvaroNeural",
+    "velocidad": "+8%"
+  },
+  "escenas": [
+    {
+      "tipo": "portada",
+      "voz": "¡Ojo! Estas son las cuatro cartas promo del prelanzamiento de la nueva expansión de Pokémon.",
+      "imagen": {
+        "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-fila.png",
+        "alto": 310
+      },
+      "credito": "Imagen: The Pokémon Company, vía PokéBeach",
+      "titulo": [
+        "4 CARTAS PROMO"
+      ],
+      "destacado": [
+        "DE PRELANZAMIENTO"
+      ],
+      "ficha": "Megaevolución-Puños Fluidos · sale el 6 feb. 2027"
+    },
+    {
+      "tipo": "imagen",
+      "voz": "Blastoise y Machamp, holográficas y con una ilustración alternativa.",
+      "imagen": {
+        "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-pareja-1.png",
+        "alto": 600
+      },
+      "credito": "Imagen: The Pokémon Company, vía PokéBeach",
+      "texto": [
+        "Blastoise · MEP 121",
+        "Machamp · MEP 122"
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "voz": "Y las otras dos son Falinks y Persian, con el sello de la expansión.",
+      "imagen": {
+        "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokebeach-pareja-2.png",
+        "alto": 600
+      },
+      "credito": "Imagen: The Pokémon Company, vía PokéBeach",
+      "texto": [
+        "Falinks · MEP 123",
+        "Persian · MEP 124"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Cada jugador se lleva la caja del prelanzamiento: un mazo de cuarenta cartas con una de las promos y cuatro sobres. Y además, tres sobres por participar.",
+      "titulo": "LA CAJA DEL PRELANZAMIENTO",
+      "items": [
+        [
+          "Mazo de 40 cartas",
+          "listo para jugar, con 1 de las 4 promos"
+        ],
+        [
+          "4 sobres",
+          "de Puños Fluidos"
+        ],
+        [
+          "+3 sobres",
+          "de premio por participar"
+        ]
+      ]
+    },
+    {
+      "tipo": "cifra",
+      "voz": "Los torneos de prelanzamiento empiezan el veintitrés de enero en tiendas participantes, y según PokéBeach duran hasta el treinta y uno.",
+      "cifra": "23 ENE.",
+      "destacado": [
+        "EMPIEZAN LOS TORNEOS"
+      ],
+      "texto": [
+        "En tiendas Play! Pokémon participantes",
+        "Hasta el 31 ene., según PokéBeach"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "voz": "Y el seis de febrero sale la expansión, con las primeras Megaevoluciones Z del juego y Mega-Lucario Z al frente.",
+      "imagen": {
+        "archivo": "reels/imagenes/2027-01-01-punos-fluidos-pokeguardian-sobre.png",
+        "alto": 340
+      },
+      "credito": "Imagen: The Pokémon Company, vía PokeGuardian",
+      "titulo": [
+        "6 DE FEBRERO"
+      ],
+      "destacado": [
+        "LLEGAN LAS MEGA Z"
+      ],
+      "texto": [
+        "Mega-Lucario Z ex encabeza la expansión",
+        "Con Mega-Garchomp Z, Mega-Absol Z y Mega-Glimmora"
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuál de las cuatro quieres que te toque? Cuéntamelo en comentarios. Y síguenos, que vamos a por los mil quinientos.",
+      "pregunta": [
+        "¿CUÁL QUIERES",
+        "QUE TE TOQUE?"
+      ],
+      "texto": [
+        "Síguenos: vamos a por los 1.500"
+      ]
+    }
+  ],
+  "salida": "reels/2027-01-01-promos-punos-fluidos.mp4",
+  "portada": "reels/2027-01-01-promos-punos-fluidos-portada.jpg"
+}
