@@ -1,0 +1,28 @@
+{
+  "etiqueta": "INFORME DEL MERCADO 2026",
+  "imagen": {
+    "archivo": "stories/imagenes/2027-01-02-informe-card-ladder-cardladder.jpg",
+    "recorte": [150, 340, 1074, 1245],
+    "alto": 280
+  },
+  "credito": "Imagen: Card Ladder",
+  "titulo": [
+    "8.780 MILLONES $",
+    "EN CARTAS EN 2026"
+  ],
+  "destacado": [
+    "MÁS DEL DOBLE QUE EN 2025"
+  ],
+  "ficha": "Pokémon 2.570 M$ · Fútbol 377 M$ · One Piece 317 M$",
+  "texto": [
+    "Pokémon fue el mercado que más vendió, según Card Ladder.",
+    "¿Has gastado tú más en cartas que en 2025?"
+  ],
+  "fuente": "Fuente: Card Ladder y Sports Illustrated · 30 dic. 2026",
+  "salida": "stories/2027-01-02-card-ladder-8780-millones.jpg",
+  "motivo": "Card Ladder publica su informe del mercado de 2026 (web oficial, datos hasta el 22 dic.; Sports Illustrated, 30 dic.): 8.780 millones de dólares en ventas de cartas seguidas en 27 grandes plataformas y ventas privadas, un 125 % más que en 2025 (3.910 millones), con 95 millones de transacciones (+47 %); Pokémon fue el mercado que más vendió (2.570 M$, por delante del baloncesto, 2.050 M$), el fútbol sumó 377 M$, One Piece 317 M$ y hubo 114 ventas de más de un millón. Puntuó 16/20 (impacto 4, relevancia 4, actualidad 4, conversación 4) frente al Umbreon Gold Star (Players promo japonesa de 2005) PSA 10 por 4,86 millones de dólares en Alt el 24 dic. (PreGradeCards, 1 ene., 15/20: pendiente de pago según Alt, venta de hace 9 días y tercera historia seguida de Pokémon y la segunda de la misma subasta de Alt tras el Arceus del 30 dic.), las 40 cartas ya enseñadas de One Piece EB-06 East Blue, que sale en inglés el 29 ene. a 4,99 $ el sobre (ExBurst, 1 ene., 13/20: poco impacto), la tienda japonesa que pide el carné a quien parezca demasiado mayor para comprar cartas Pokémon (Kanto Post, 31 dic., 13/20: ya descartada dos días) y la Valentine's Box de Pokémon del 15 ene. en EE. UU. y Reino Unido (ColleX, 11/20: anunciada hace semanas y en España sin fecha). En fútbol no salió ninguna noticia de cartas de los últimos días. Cambia de las falsificaciones de Pokémon de ayer a mercado, une en un dato los tres temas del perfil (Pokémon, fútbol y One Piece), sigue el formato de cifras grandes e informes anuales que más alcance ha dado (PSA 28 millones, 163) y lleva una pregunta de sí o no, como pedía el log de ayer tras cero respuestas.",
+  "url_fuente": "https://www.cardladder.com/2026/",
+  "url_fuente_2": "https://www.si.com/collectibles/card-ladder-s-2026-report-proves-the-hobby-is-thriving",
+  "url_imagen": "https://www.cardladder.com/2026/market-report-cover.jpg",
+  "nota_imagen": "Portada oficial del informe Card Ladder 2026 Market Report (og:image de cardladder.com/2026), recortada alrededor del recuadro central. La imagen principal de Sports Illustrated es una carta con la foto de un jugador real (Cooper Flagg) y las páginas del informe con gráficos son .webp, que Google Docs no importa (zip sin imágenes)."
+}
